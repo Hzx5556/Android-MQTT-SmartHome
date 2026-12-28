@@ -1,1 +1,17 @@
-cGFja2FnZSBjb20uZXhhbXBsZS5wcm9qZWN0X21xdHQ7CgppbXBvcnQgb3JnLmp1bml0LlRlc3Q7CgppbXBvcnQgc3RhdGljIG9yZy5qdW5pdC5Bc3NlcnQuKjsKCi8qKgogKiBFeGFtcGxlIGxvY2FsIHVuaXQgdGVzdCwgd2hpY2ggd2lsbCBleGVjdXRlIG9uIHRoZSBkZXZlbG9wbWVudCBtYWNoaW5lIChob3N0KS4KICoKICogQHNlZSA8YSBocmVmPSJodHRwOi8vZC5hbmRyb2lkLmNvbS90b29scy90ZXN0aW5nIj5UZXN0aW5nIGRvY3VtZW50YXRpb248L2E+CiAqLwpwdWJsaWMgY2xhc3MgRXhhbXBsZVVuaXRUZXN0IHsKICAgIEBUZXN0CiAgICBwdWJsaWMgdm9pZCBhZGRpdGlvbl9pc0NvcnJlY3QoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKDQsIDIgKyAyKTsKICAgIH0KfQ==
+package com.example.project_mqtt;
+
+import org.junit.Test;
+
+import static org.junit.Assert.*;
+
+/**
+ * Example local unit test, which will execute on the development machine (host).
+ *
+ * @see <a href="http://d.android.com/tools/testing">Testing documentation</a>
+ */
+public class ExampleUnitTest {
+    @Test
+    public void addition_isCorrect() {
+        assertEquals(4, 2 + 2);
+    }
+}

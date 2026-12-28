@@ -1,1 +1,60 @@
-cGx1Z2lucyB7CiAgICBhbGlhcyhsaWJzLnBsdWdpbnMuYW5kcm9pZC5hcHBsaWNhdGlvbikKfQoKYW5kcm9pZCB7CiAgICBuYW1lc3BhY2UgPSAiY29tLmV4YW1wbGUucHJvamVjdF9tcXR0IgogICAgY29tcGlsZVNkayA9IDM2CgogICAgZGVmYXVsdENvbmZpZyB7CiAgICAgICAgYXBwbGljYXRpb25JZCA9ICJjb20uZXhhbXBsZS5wcm9qZWN0X21xdHQiCiAgICAgICAgbWluU2RrID0gMjQKICAgICAgICB0YXJnZXRTZGsgPSAzMwogICAgICAgIHZlcnNpb25Db2RlID0gMQogICAgICAgIHZlcnNpb25OYW1lID0gIjEuMCIKCiAgICAgICAgdGVzdEluc3RydW1lbnRhdGlvblJ1bm5lciA9ICJhbmRyb2lkeC50ZXN0LnJ1bm5lci5BbmRyb2lkSlVuaXRSdW5uZXIiCiAgICB9CgogICAgYnVpbGRUeXBlcyB7CiAgICAgICAgcmVsZWFzZSB7CiAgICAgICAgICAgIGlzTWluaWZ5RW5hYmxlZCA9IGZhbHNlCiAgICAgICAgICAgIHByb2d1YXJkRmlsZXMoCiAgICAgICAgICAgICAgICBnZXREZWZhdWx0UHJvZ3VhcmRGaWxlKCJwcm9ndWFyZC1hbmRyb2lkLW9wdGltaXplLnR4dCIpLAogICAgICAgICAgICAgICAgInByb2d1YXJkLXJ1bGVzLnBybyIKICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KICAgIGNvbXBpbGVPcHRpb25zIHsKICAgICAgICBzb3VyY2VDb21wYXRpYmlsaXR5ID0gSmF2YVZlcnNpb24uVkVSU0lPTl8xMQogICAgICAgIHRhcmdldENvbXBhdGliaWxpdHkgPSBKYXZhVmVyc2lvbi5WRVJTSU9OXzExCiAgICB9CiAgICBwYWNrYWdpbmcgewogICAgICAgIHJlc291cmNlcyB7CiAgICAgICAgICAgIGV4Y2x1ZGVzICs9IHNldE9mKAogICAgICAgICAgICAgICAgIk1FVEEtSU5GL0lOREVYLkxJU1QiLAogICAgICAgICAgICAgICAgIk1FVEEtSU5GL0RFUEVOREVOQ0lFUyIsCiAgICAgICAgICAgICAgICAiTUVUQS1JTkYvTElDRU5TRSIsCiAgICAgICAgICAgICAgICAiTUVUQS1JTkYvTElDRU5TRS50eHQiLAogICAgICAgICAgICAgICAgIk1FVEEtSU5GL05PVElDRSIsCiAgICAgICAgICAgICAgICAiTUVUQS1JTkYvTk9USUNFLnR4dCIKICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KfQoKZGVwZW5kZW5jaWVzIHsKCiAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmFwcGNvbXBhdCkKICAgIGltcGxlbWVudGF0aW9uKGxpYnMubWF0ZXJpYWwpCiAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmFjdGl2aXR5KQogICAgaW1wbGVtZW50YXRpb24obGlicy5jb25zdHJhaW50bGF5b3V0KQogICAgdGVzdEltcGxlbWVudGF0aW9uKGxpYnMuanVuaXQpCiAgICBhbmRyb2lkVGVzdEltcGxlbWVudGF0aW9uKGxpYnMuZXh0Lmp1bml0KQogICAgYW5kcm9pZFRlc3RJbXBsZW1lbnRhdGlvbihsaWJzLmVzcHJlc3NvLmNvcmUpCiAgICBpbXBsZW1lbnRhdGlvbigiY29tLnNxdWFyZXVwLm9raHR0cDM6b2todHRwOjQuMTEuMCIpCiAgICBpbXBsZW1lbnRhdGlvbigiY29tLnNxdWFyZXVwLm9raHR0cDM6bG9nZ2luZy1pbnRlcmNlcHRvcjo0LjExLjAiKQogICAgaW1wbGVtZW50YXRpb24oIm9yZy5lY2xpcHNlLnBhaG86b3JnLmVjbGlwc2UucGFoby5jbGllbnQubXF0dHYzOjEuMi41IikKICAgIGltcGxlbWVudGF0aW9uKCJjb20uZ2l0aHViLmhhbm5lc2EyOnBhaG8ubXF0dC5hbmRyb2lkOjQuNC4yIikKICAgIGltcGxlbWVudGF0aW9uKCJhbmRyb2lkeC5sb2NhbGJyb2FkY2FzdG1hbmFnZXI6bG9jYWxicm9hZGNhc3RtYW5hZ2VyOjEuMS4wIikKfQ==
+plugins {
+    alias(libs.plugins.android.application)
+}
+
+android {
+    namespace = "com.example.project_mqtt"
+    compileSdk = 36
+
+    defaultConfig {
+        applicationId = "com.example.project_mqtt"
+        minSdk = 24
+        targetSdk = 33
+        versionCode = 1
+        versionName = "1.0"
+
+        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            isMinifyEnabled = false
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro"
+            )
+        }
+    }
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_11
+        targetCompatibility = JavaVersion.VERSION_11
+    }
+    packaging {
+        resources {
+            excludes += setOf(
+                "META-INF/INDEX.LIST",
+                "META-INF/DEPENDENCIES",
+                "META-INF/LICENSE",
+                "META-INF/LICENSE.txt",
+                "META-INF/NOTICE",
+                "META-INF/NOTICE.txt"
+            )
+        }
+    }
+}
+
+dependencies {
+
+    implementation(libs.appcompat)
+    implementation(libs.material)
+    implementation(libs.activity)
+    implementation(libs.constraintlayout)
+    testImplementation(libs.junit)
+    androidTestImplementation(libs.ext.junit)
+    androidTestImplementation(libs.espresso.core)
+    implementation("com.squareup.okhttp3:okhttp:4.11.0")
+    implementation("com.squareup.okhttp3:logging-interceptor:4.11.0")
+    implementation("org.eclipse.paho:org.eclipse.paho.client.mqttv3:1.2.5")
+    implementation("com.github.hannesa2:paho.mqtt.android:4.4.2")
+    implementation("androidx.localbroadcastmanager:localbroadcastmanager:1.1.0")
+}

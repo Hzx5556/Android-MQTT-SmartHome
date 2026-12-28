@@ -1,1 +1,140 @@
-cGFja2FnZSBjb20uZXhhbXBsZS5wcm9qZWN0X21xdHQ7DQoNCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQucG0uRmVhdHVyZUdyb3VwSW5mbzsNCmltcG9ydCBhbmRyb2lkLm9zLkJ1bmRsZTsNCmltcG9ydCBhbmRyb2lkLnV0aWwuTG9nOw0KaW1wb3J0IGFuZHJvaWQudmlldy5MYXlvdXRJbmZsYXRlcjsNCmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldzsNCmltcG9ydCBhbmRyb2lkLnZpZXcuVmlld0dyb3VwOw0KaW1wb3J0IGFuZHJvaWQud2lkZ2V0LlRleHRWaWV3Ow0KDQppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5Ob25OdWxsOw0KaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uTnVsbGFibGU7DQppbXBvcnQgYW5kcm9pZHguZnJhZ21lbnQuYXBwLkZyYWdtZW50Ow0KDQppbXBvcnQgb3JnLmpzb24uSlNPTkV4Y2VwdGlvbjsNCmltcG9ydCBvcmcuanNvbi5KU09OT2JqZWN0Ow0KDQpwdWJsaWMgY2xhc3MgRGF0YURpc3BsYXlGcmFnbWVudCBleHRlbmRzIEZyYWdtZW50IHsNCg0KICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIFN0cmluZyBUQUcgPSAiRGF0YURpc3BsYXlGcmFnbWVudCI7DQoNCiAgICAvL+eOr+Wig+aVsOaNruinhuWbvg0KICAgIHByaXZhdGUgVGV4dFZpZXcgdGVtcFZhbHVlLCBodW1pZGl0eVZhbHVlLCBsaWdodFZhbHVlOw0KDQogICAgLy/nhafmmI7ns7vnu5/op4blm74NCiAgICBwcml2YXRlIFRleHRWaWV3IExpZ2h0X1N5c3RlbV9Wb2x0LCBMaWdodF9TeXN0ZW1fQ3VyLCBMaWdodF9TeXN0ZW1fUG93ZXIsTGlnaHRfU3lzdGVtX0VuZXJneTsNCg0KICAgIC8v6aOO5py657O757uf6KeG5Zu+DQogICAgcHJpdmF0ZSBUZXh0VmlldyBGYW5fU3lzdGVtX1ZvbHQsIEZhbl9TeXN0ZW1fQ3VyLCBGYW5fU3lzdGVtX1Bvd2VyLEZhbl9TeXN0ZW1fRW5lcmd5Ow0KICAgIC8v5a6/6IiN55So55S157O757uf6KeG5Zu+DQogICAgcHJpdmF0ZSBUZXh0VmlldyBkb3JtaXRvcnlfVm9sdCwgZG9ybWl0b3J5X0N1ciwgZG9ybWl0b3J5X1Bvd2VyLGRvcm1pdG9yeV9FbmVyZ3k7ICAgIEBOdWxsYWJsZQ0KICAgIEBPdmVycmlkZQ0KICAgIHB1YmxpYyBWaWV3IG9uQ3JlYXRlVmlldyhATm9uTnVsbCBMYXlvdXRJbmZsYXRlciBpbmZsYXRlciwgQE51bGxhYmxlIFZpZXdHcm91cCBjb250YWluZXIsIEBOdWxsYWJsZSBCdW5kbGUgc2F2ZWRJbnN0YW5jZVN0YXRlKSB7DQogICAgICAgIFZpZXcgdmlldyA9IGluZmxhdGVyLmluZmxhdGUoUi5sYXlvdXQuZnJhZ21lbnRfZGF0YV9kaXNwbGF5LCBjb250YWluZXIsIGZhbHNlKTsNCiAgICAgICAgaW5pdFZpZXdzKHZpZXcpOw0KICAgICAgICByZXR1cm4gdmlldzsNCiAgICB9DQoNCiAgICBwcml2YXRlIHZvaWQgaW5pdFZpZXdzKFZpZXcgdmlldykgew0KICAgICAgICAvL+eOr+Wig+aVsOaNruezu+e7nw0KICAgICAgICB0ZW1wVmFsdWUgPSB2aWV3LmZpbmRWaWV3QnlJZChSLmlkLnRlbXBfdmFsdWUpOw0KICAgICAgICBodW1pZGl0eVZhbHVlPSB2aWV3LmZpbmRWaWV3QnlJZChSLmlkLmh1bV92YWx1ZSk7DQogICAgICAgIGxpZ2h0VmFsdWUgPSB2aWV3LmZpbmRWaWV3QnlJZChSLmlkLmxpZ2h0X3ZhbHVlKTsNCiAgICAgICAgLy/nhafmmI7ns7vnu58NCiAgICAgICAgTGlnaHRfU3lzdGVtX1ZvbHQgPSB2aWV3LmZpbmRWaWV3QnlJZChSLmlkLmxpZ2h0X3N5c3RlbV92b2x0KTsNCiAgICAgICAgTGlnaHRfU3lzdGVtX0N1cj12aWV3LmZpbmRWaWV3QnlJZChSLmlkLmxpZ2h0X3N5c3RlbV9jdXIpOw0KICAgICAgICBMaWdodF9TeXN0ZW1fUG93ZXIgPXZpZXcuZmluZFZpZXdCeUlkKFIuaWQubGlnaHRfc3lzdGVtX3Bvdyk7DQogICAgICAgIExpZ2h0X1N5c3RlbV9FbmVyZ3k9dmlldy5maW5kVmlld0J5SWQoUi5pZC5saWdodF9zeXN0ZW1fZW5lcmd5KTsNCiAgICAgICAgLy/po47mnLrns7vnu58NCiAgICAgICAgRmFuX1N5c3RlbV9Wb2x0ID0gdmlldy5maW5kVmlld0J5SWQoUi5pZC5mYW5fc3lzdGVtX3ZvbHQpOw0KICAgICAgICBGYW5fU3lzdGVtX0N1ciA9IHZpZXcuZmluZFZpZXdCeUlkKFIuaWQuZmFuX3N5c3RlbV9jdXIpOw0KICAgICAgICBGYW5fU3lzdGVtX1Bvd2VyID0gdmlldy5maW5kVmlld0J5SWQoUi5pZC5mYW5fc3lzdGVtX3Bvd2VyKTsNCiAgICAgICAgRmFuX1N5c3RlbV9FbmVyZ3kgPSB2aWV3LmZpbmRWaWV3QnlJZChSLmlkLmZhbl9zeXN0ZW1fZW5lcmd5KTsNCiAgICAgICAgLy/lrr/oiI3nlKjnlLUNCiAgICAgICAgZG9ybWl0b3J5X1ZvbHQgPSB2aWV3LmZpbmRWaWV3QnlJZChSLmlkLmRvcm1pdG9yeV92b2x0KTsNCiAgICAgICAgZG9ybWl0b3J5X0N1ciA9IHZpZXcuZmluZFZpZXdCeUlkKFIuaWQuZG9ybWl0b3J5X2N1cik7DQogICAgICAgIGRvcm1pdG9yeV9Qb3dlciA9IHZpZXcuZmluZFZpZXdCeUlkKFIuaWQuZG9ybWl0b3J5X3Bvd2VyKTsNCiAgICAgICAgZG9ybWl0b3J5X0VuZXJneSA9IHZpZXcuZmluZFZpZXdCeUlkKFIuaWQuZG9ybWl0b3J5X2VuZXJneSk7DQoNCg0KICAgICAgICBMb2cuZChUQUcsICLmlbDmja7lsZXnpLrnlYzpnaLop4blm77liJ3lp4vljJblrozmiJAiKTsNCiAgICB9DQoNCiAgICAvKioNCiAgICAgKiDlpITnkIZNUVRU5raI5oGvDQogICAgICovDQogICAgcHVibGljIHZvaWQgaGFuZGxlTXF0dE1lc3NhZ2UoU3RyaW5nIHRvcGljLCBTdHJpbmcgbWVzc2FnZSkgew0KICAgICAgICAvL0xvZy5kKFRBRywgIuWkhOeQhuaVsOaNruWxleekuua2iOaBryAgZGlzcGxheTogIiArIHRvcGljKTsNCiAgICAgICAgTG9nLmQoVEFHLCLmlLbliLDnmoTmlbDmja7vvJoiK21lc3NhZ2UpOw0KICAgICAgICB0cnl7DQogICAgICAgICAgICBKU09OT2JqZWN0IGpzb25EYXRhID0gbmV3IEpTT05PYmplY3QobWVzc2FnZSk7DQogICAgICAgICAgICByZXF1aXJlQWN0aXZpdHkoKS5ydW5PblVpVGhyZWFkKCgpLT57DQogICAgICAgICAgICAgICAgdHJ5IHsNCiAgICAgICAgICAgICAgICAgICAgdXBkYXRlVUlXaXRoRGF0YShqc29uRGF0YSk7DQogICAgICAgICAgICAgICAgfWNhdGNoICggSlNPTkV4Y2VwdGlvbiBlKXsNCiAgICAgICAgICAgICAgICAgICAgTG9nLmUoVEFHLCJKU09O6Kej5p6Q5aSx6LSlOiAiICsgZS5nZXRNZXNzYWdlKCkpOw0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0pOw0KICAgICAgICB9Y2F0Y2ggKEpTT05FeGNlcHRpb24gZSl7DQogICAgICAgICAgICBMb2cuZShUQUcsIkpTT07op6PmnpDlpLHotKUiICsgZS5nZXRNZXNzYWdlKCkpOw0KICAgICAgICB9DQogICAgfQ0KICAgIHByaXZhdGUgdm9pZCB1cGRhdGVVSVdpdGhEYXRhKEpTT05PYmplY3QgZGF0YSkgdGhyb3dzIEpTT05FeGNlcHRpb24gew0KICAgICAgICAvLyDnjq/looPmlbDmja7ns7vnu58NCiAgICAgICAgaWYgKGRhdGEuaGFzKCJ0ZW1wIikpIHsNCiAgICAgICAgICAgIHRlbXBWYWx1ZS5zZXRUZXh0KFN0cmluZy5mb3JtYXQoIiUuMWbihIMiLCBkYXRhLmdldERvdWJsZSgidGVtcCIpKSk7DQogICAgICAgIH0NCiAgICAgICAgaWYgKGRhdGEuaGFzKCJodW1pIikpIHsNCiAgICAgICAgICAgIGh1bWlkaXR5VmFsdWUuc2V0VGV4dChTdHJpbmcuZm9ybWF0KCIlLjFmJSUiLCBkYXRhLmdldERvdWJsZSgiaHVtaSIpKSk7DQogICAgICAgIH0NCiAgICAgICAgaWYgKGRhdGEuaGFzKCJsaWdodCIpKSB7DQogICAgICAgICAgICBsaWdodFZhbHVlLnNldFRleHQoU3RyaW5nLnZhbHVlT2YoZGF0YS5nZXRJbnQoImxpZ2h0IikpKTsNCiAgICAgICAgfQ0KDQogICAgICAgIC8vIOeFp+aYjuezu+e7nyAtIOWBh+iuvuWvueW6lCB2b2x0XzEsIGN1cl8xLCBwb3dfMSwgZW5lcmd5XzENCiAgICAgICAgaWYgKGRhdGEuaGFzKCJ2b2x0XzEiKSkgew0KICAgICAgICAgICAgTGlnaHRfU3lzdGVtX1ZvbHQuc2V0VGV4dChTdHJpbmcuZm9ybWF0KCIlLjFmViIsIGRhdGEuZ2V0RG91YmxlKCJ2b2x0XzEiKSkpOw0KICAgICAgICB9DQogICAgICAgIGlmIChkYXRhLmhhcygiY3VyXzEiKSkgew0KICAgICAgICAgICAgTGlnaHRfU3lzdGVtX0N1ci5zZXRUZXh0KFN0cmluZy5mb3JtYXQoIiUuM2ZBIiwgZGF0YS5nZXREb3VibGUoImN1cl8xIikpKTsNCiAgICAgICAgfQ0KICAgICAgICBpZiAoZGF0YS5oYXMoInBvd18xIikpIHsNCiAgICAgICAgICAgIExpZ2h0X1N5c3RlbV9Qb3dlci5zZXRUZXh0KFN0cmluZy5mb3JtYXQoIiUuMWZXIiwgZGF0YS5nZXREb3VibGUoInBvd18xIikpKTsNCiAgICAgICAgfQ0KICAgICAgICBpZiAoZGF0YS5oYXMoImVuZXJneV8xIikpIHsNCiAgICAgICAgICAgIExpZ2h0X1N5c3RlbV9FbmVyZ3kuc2V0VGV4dChTdHJpbmcuZm9ybWF0KCIlLjFma1doIiwgZGF0YS5nZXREb3VibGUoImVuZXJneV8xIikpKTsNCiAgICAgICAgfQ0KDQogICAgICAgIC8vIOmjjuacuuezu+e7nyAtIOWBh+iuvuWvueW6lCB2b2x0XzIsIGN1cl8yLCBwb3dfMiwgZW5lcmd5XzINCiAgICAgICAgaWYgKGRhdGEuaGFzKCJ2b2x0XzIiKSkgew0KICAgICAgICAgICAgRmFuX1N5c3RlbV9Wb2x0LnNldFRleHQoU3RyaW5nLmZvcm1hdCgiJS4xZlYiLCBkYXRhLmdldERvdWJsZSgidm9sdF8yIikpKTsNCiAgICAgICAgfQ0KICAgICAgICBpZiAoZGF0YS5oYXMoImN1cl8yIikpIHsNCiAgICAgICAgICAgIEZhbl9TeXN0ZW1fQ3VyLnNldFRleHQoU3RyaW5nLmZvcm1hdCgiJS4zZkEiLCBkYXRhLmdldERvdWJsZSgiY3VyXzIiKSkpOw0KICAgICAgICB9DQogICAgICAgIGlmIChkYXRhLmhhcygicG93XzIiKSkgew0KICAgICAgICAgICAgRmFuX1N5c3RlbV9Qb3dlci5zZXRUZXh0KFN0cmluZy5mb3JtYXQoIiUuMWZXIiwgZGF0YS5nZXREb3VibGUoInBvd18yIikpKTsNCiAgICAgICAgfQ0KICAgICAgICBpZiAoZGF0YS5oYXMoImVuZXJneV8yIikpIHsNCiAgICAgICAgICAgIEZhbl9TeXN0ZW1fRW5lcmd5LnNldFRleHQoU3RyaW5nLmZvcm1hdCgiJS4xZmtXaCIsIGRhdGEuZ2V0RG91YmxlKCJlbmVyZ3lfMiIpKSk7DQogICAgICAgIH0NCg0KICAgICAgICAvLyDlrr/oiI3nlKjnlLUgLSDlgYforr7lr7nlupQgdm9sdF8zLCBjdXJfMywgcG93XzMsIGVuZXJneV8zDQogICAgICAgIGlmIChkYXRhLmhhcygidm9sdF8zIikpIHsNCiAgICAgICAgICAgIGRvcm1pdG9yeV9Wb2x0LnNldFRleHQoU3RyaW5nLmZvcm1hdCgiJS4xZlYiLCBkYXRhLmdldERvdWJsZSgidm9sdF8zIikpKTsNCiAgICAgICAgfQ0KICAgICAgICBpZiAoZGF0YS5oYXMoImN1cl8zIikpIHsNCiAgICAgICAgICAgIGRvcm1pdG9yeV9DdXIuc2V0VGV4dChTdHJpbmcuZm9ybWF0KCIlLjNmQSIsIGRhdGEuZ2V0RG91YmxlKCJjdXJfMyIpKSk7DQogICAgICAgIH0NCiAgICAgICAgaWYgKGRhdGEuaGFzKCJwb3dfMyIpKSB7DQogICAgICAgICAgICBkb3JtaXRvcnlfUG93ZXIuc2V0VGV4dChTdHJpbmcuZm9ybWF0KCIlLjFmVyIsIGRhdGEuZ2V0RG91YmxlKCJwb3dfMyIpKSk7DQogICAgICAgIH0NCiAgICAgICAgaWYgKGRhdGEuaGFzKCJlbmVyZ3lfMyIpKSB7DQogICAgICAgICAgICBkb3JtaXRvcnlfRW5lcmd5LnNldFRleHQoU3RyaW5nLmZvcm1hdCgiJS4xZmtXaCIsIGRhdGEuZ2V0RG91YmxlKCJlbmVyZ3lfMyIpKSk7DQogICAgICAgIH0NCg0KICAgICAgICBMb2cuZChUQUcsICJVSeabtOaWsOWujOaIkCIpOw0KICAgIH0NCg0KfQ==
+package com.example.project_mqtt;
+
+import android.content.pm.FeatureGroupInfo;
+import android.os.Bundle;
+import android.util.Log;
+import android.view.LayoutInflater;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.TextView;
+
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+import androidx.fragment.app.Fragment;
+
+import org.json.JSONException;
+import org.json.JSONObject;
+
+public class DataDisplayFragment extends Fragment {
+
+    private static final String TAG = "DataDisplayFragment";
+
+    //环境数据视图
+    private TextView tempValue, humidityValue, lightValue;
+
+    //照明系统视图
+    private TextView Light_System_Volt, Light_System_Cur, Light_System_Power,Light_System_Energy;
+
+    //风机系统视图
+    private TextView Fan_System_Volt, Fan_System_Cur, Fan_System_Power,Fan_System_Energy;
+    //宿舍用电系统视图
+    private TextView dormitory_Volt, dormitory_Cur, dormitory_Power,dormitory_Energy;    @Nullable
+    @Override
+    public View onCreateView(@NonNull LayoutInflater inflater, @Nullable ViewGroup container, @Nullable Bundle savedInstanceState) {
+        View view = inflater.inflate(R.layout.fragment_data_display, container, false);
+        initViews(view);
+        return view;
+    }
+
+    private void initViews(View view) {
+        //环境数据系统
+        tempValue = view.findViewById(R.id.temp_value);
+        humidityValue= view.findViewById(R.id.hum_value);
+        lightValue = view.findViewById(R.id.light_value);
+        //照明系统
+        Light_System_Volt = view.findViewById(R.id.light_system_volt);
+        Light_System_Cur=view.findViewById(R.id.light_system_cur);
+        Light_System_Power =view.findViewById(R.id.light_system_pow);
+        Light_System_Energy=view.findViewById(R.id.light_system_energy);
+        //风机系统
+        Fan_System_Volt = view.findViewById(R.id.fan_system_volt);
+        Fan_System_Cur = view.findViewById(R.id.fan_system_cur);
+        Fan_System_Power = view.findViewById(R.id.fan_system_power);
+        Fan_System_Energy = view.findViewById(R.id.fan_system_energy);
+        //宿舍用电
+        dormitory_Volt = view.findViewById(R.id.dormitory_volt);
+        dormitory_Cur = view.findViewById(R.id.dormitory_cur);
+        dormitory_Power = view.findViewById(R.id.dormitory_power);
+        dormitory_Energy = view.findViewById(R.id.dormitory_energy);
+
+
+        Log.d(TAG, "数据展示界面视图初始化完成");
+    }
+
+    /**
+     * 处理MQTT消息
+     */
+    public void handleMqttMessage(String topic, String message) {
+        //Log.d(TAG, "处理数据展示消息  display: " + topic);
+        Log.d(TAG,"收到的数据："+message);
+        try{
+            JSONObject jsonData = new JSONObject(message);
+            requireActivity().runOnUiThread(()->{
+                try {
+                    updateUIWithData(jsonData);
+                }catch ( JSONException e){
+                    Log.e(TAG,"JSON解析失败: " + e.getMessage());
+                }
+            });
+        }catch (JSONException e){
+            Log.e(TAG,"JSON解析失败" + e.getMessage());
+        }
+    }
+    private void updateUIWithData(JSONObject data) throws JSONException {
+        // 环境数据系统
+        if (data.has("temp")) {
+            tempValue.setText(String.format("%.1f℃", data.getDouble("temp")));
+        }
+        if (data.has("humi")) {
+            humidityValue.setText(String.format("%.1f%%", data.getDouble("humi")));
+        }
+        if (data.has("light")) {
+            lightValue.setText(String.valueOf(data.getInt("light")));
+        }
+
+        // 照明系统 - 假设对应 volt_1, cur_1, pow_1, energy_1
+        if (data.has("volt_1")) {
+            Light_System_Volt.setText(String.format("%.1fV", data.getDouble("volt_1")));
+        }
+        if (data.has("cur_1")) {
+            Light_System_Cur.setText(String.format("%.3fA", data.getDouble("cur_1")));
+        }
+        if (data.has("pow_1")) {
+            Light_System_Power.setText(String.format("%.1fW", data.getDouble("pow_1")));
+        }
+        if (data.has("energy_1")) {
+            Light_System_Energy.setText(String.format("%.1fkWh", data.getDouble("energy_1")));
+        }
+
+        // 风机系统 - 假设对应 volt_2, cur_2, pow_2, energy_2
+        if (data.has("volt_2")) {
+            Fan_System_Volt.setText(String.format("%.1fV", data.getDouble("volt_2")));
+        }
+        if (data.has("cur_2")) {
+            Fan_System_Cur.setText(String.format("%.3fA", data.getDouble("cur_2")));
+        }
+        if (data.has("pow_2")) {
+            Fan_System_Power.setText(String.format("%.1fW", data.getDouble("pow_2")));
+        }
+        if (data.has("energy_2")) {
+            Fan_System_Energy.setText(String.format("%.1fkWh", data.getDouble("energy_2")));
+        }
+
+        // 宿舍用电 - 假设对应 volt_3, cur_3, pow_3, energy_3
+        if (data.has("volt_3")) {
+            dormitory_Volt.setText(String.format("%.1fV", data.getDouble("volt_3")));
+        }
+        if (data.has("cur_3")) {
+            dormitory_Cur.setText(String.format("%.3fA", data.getDouble("cur_3")));
+        }
+        if (data.has("pow_3")) {
+            dormitory_Power.setText(String.format("%.1fW", data.getDouble("pow_3")));
+        }
+        if (data.has("energy_3")) {
+            dormitory_Energy.setText(String.format("%.1fkWh", data.getDouble("energy_3")));
+        }
+
+        Log.d(TAG, "UI更新完成");
+    }
+
+}

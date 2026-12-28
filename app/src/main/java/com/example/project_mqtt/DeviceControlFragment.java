@@ -1,1 +1,524 @@
-cGFja2FnZSBjb20uZXhhbXBsZS5wcm9qZWN0X21xdHQ7CgppbXBvcnQgYW5kcm9pZC5vcy5CdW5kbGU7CmltcG9ydCBhbmRyb2lkLm9zLkhhbmRsZXI7CmltcG9ydCBhbmRyb2lkLm9zLkxvb3BlcjsKaW1wb3J0IGFuZHJvaWQudXRpbC5Mb2c7CmltcG9ydCBhbmRyb2lkLnZpZXcuTGF5b3V0SW5mbGF0ZXI7CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldzsKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3R3JvdXA7CmltcG9ydCBhbmRyb2lkLndpZGdldC5CdXR0b247CmltcG9ydCBhbmRyb2lkLndpZGdldC5Db21wb3VuZEJ1dHRvbjsKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LlRvYXN0OwoKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uTm9uTnVsbDsKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uTnVsbGFibGU7CmltcG9ydCBhbmRyb2lkeC5hcHBjb21wYXQuYXBwLkFsZXJ0RGlhbG9nOwppbXBvcnQgYW5kcm9pZHguZnJhZ21lbnQuYXBwLkZyYWdtZW50OwoKaW1wb3J0IGNvbS5nb29nbGUuYW5kcm9pZC5tYXRlcmlhbC5idXR0b24uTWF0ZXJpYWxCdXR0b247CmltcG9ydCBjb20uZ29vZ2xlLmFuZHJvaWQubWF0ZXJpYWwuc3dpdGNobWF0ZXJpYWwuU3dpdGNoTWF0ZXJpYWw7CgppbXBvcnQgb3JnLmpzb24uSlNPTkV4Y2VwdGlvbjsKaW1wb3J0IG9yZy5qc29uLkpTT05PYmplY3Q7CmltcG9ydCBjb20uZXhhbXBsZS5wcm9qZWN0X21xdHQudXRpbHMuT2tIdHRwTWFuYWdlcjsKaW1wb3J0IGNvbS5leGFtcGxlLnByb2plY3RfbXF0dC5tcXR0U2VydmljZS5kYXRhLk1zZ0RhdGE7CgppbXBvcnQgamF2YS51dGlsLkl0ZXJhdG9yOwppbXBvcnQgamF2YS51dGlsLk9iamVjdHM7CmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5FeGVjdXRvclNlcnZpY2U7CmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5FeGVjdXRvcnM7CgpwdWJsaWMgY2xhc3MgRGV2aWNlQ29udHJvbEZyYWdtZW50IGV4dGVuZHMgRnJhZ21lbnQgewoKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIFN0cmluZyBUQUcgPSAiRGV2aWNlQ29udHJvbEZyYWdtZW50IjsKICAgIC8vIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIEhUVFAgUlBDIOmFjee9riAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQoKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIFN0cmluZyBHQVRFV0FZX0RFVklDRV9JRCA9ICJZT1VSX0dBVEVXQVlfREVWSUNFX0lEIjsgLy8g572R5YWz6K6+5aSHIElE77yM6L+Q6KGM5pe25oyJ5a6e6ZmFIFRoaW5nc0JvYXJkIOiuvuWkh+Whq+WGmQogICAgcHJpdmF0ZSBzdGF0aWMgU3RyaW5nIEpXVF9UT0tFTiA9ICIiOwogICAgLy8gLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCgogICAgLyoqCiAgICAgKiDliqjmgIHojrflj5YgVGhpbmdzQm9hcmQg5pyN5Yqh5Zmo5Zyw5Z2A77yI5q+P5qyh6LCD55So6K+75pyA5paw6YWN572u77yJCiAgICAgKi8KICAgIHByaXZhdGUgU3RyaW5nIGdldFRiVXJsKCkgewogICAgICAgIHJldHVybiAiaHR0cDovLyIgKyBNc2dEYXRhLmNsb3VkSXAgKyAiOiIgKyBNc2dEYXRhLnRiSHR0cFBvcnQ7CiAgICB9CgogICAgLy8g54Gv5YWJ5byA5YWzCiAgICBwcml2YXRlIFN3aXRjaE1hdGVyaWFsIGxpZ2h0MVN3aXRjaCwgbGlnaHQyU3dpdGNoLCBsaWdodDNTd2l0Y2g7CiAgICAvLyDpo47miYflvIDlhbMKICAgIC8vcHJpdmF0ZSBTd2l0Y2hNYXRlcmlhbCBmYW4xU3dpdGNoLCBmYW4yU3dpdGNoLCBmYW4zU3dpdGNoOwoKICAgIHByaXZhdGUgQnV0dG9uIHNoYW4xU3dpdGNoLHNoYW4yU3dpdGNoLHNoYW4zU3dpdGNoLHNoYW40U3dpdGNoOwogICAgLy8g5o6n5Yi25oyJ6ZKuCiAgICBwcml2YXRlIE1hdGVyaWFsQnV0dG9uIGJ0bkFsbE9uLCBidG5BbGxPZmY7CgogICAgcHJpdmF0ZSBNYWluQWN0aXZpdHkgbWFpbkFjdGl2aXR5OwogICAgcHJpdmF0ZSBPa0h0dHBNYW5hZ2VyIG9rSHR0cE1hbmFnZXI7CgogICAgQE51bGxhYmxlCiAgICBAT3ZlcnJpZGUKICAgIHB1YmxpYyBWaWV3IG9uQ3JlYXRlVmlldyhATm9uTnVsbCBMYXlvdXRJbmZsYXRlciBpbmZsYXRlciwgQE51bGxhYmxlIFZpZXdHcm91cCBjb250YWluZXIsIEBOdWxsYWJsZSBCdW5kbGUgc2F2ZWRJbnN0YW5jZVN0YXRlKSB7CiAgICAgICAgVmlldyB2aWV3ID0gaW5mbGF0ZXIuaW5mbGF0ZShSLmxheW91dC5mcmFnbWVudF9kZXZpY2VfY29udHJvbCwgY29udGFpbmVyLCBmYWxzZSk7CiAgICAgICAgaW5pdFZpZXdzKHZpZXcpOwogICAgICAgIHNldHVwTGlzdGVuZXJzKCk7CiAgICAgICAgc2V0dXBPa0h0dHAoKTsKICAgICAgICByZXR1cm4gdmlldzsKICAgIH0KCiAgICBAT3ZlcnJpZGUKICAgIHB1YmxpYyB2b2lkIG9uQWN0aXZpdHlDcmVhdGVkKEBOdWxsYWJsZSBCdW5kbGUgc2F2ZWRJbnN0YW5jZVN0YXRlKSB7CiAgICAgICAgc3VwZXIub25BY3Rpdml0eUNyZWF0ZWQoc2F2ZWRJbnN0YW5jZVN0YXRlKTsKICAgICAgICBtYWluQWN0aXZpdHkgPSAoTWFpbkFjdGl2aXR5KSBnZXRBY3Rpdml0eSgpOwogICAgfQoKICAgIHByaXZhdGUgdm9pZCBpbml0Vmlld3MoVmlldyB2aWV3KSB7CiAgICAgICAgLy8g54Gv5YWJ5byA5YWzCiAgICAgICAgbGlnaHQxU3dpdGNoID0gdmlldy5maW5kVmlld0J5SWQoUi5pZC5saWdodF8xX3N3aXRjaCk7CiAgICAgICAgbGlnaHQyU3dpdGNoID0gdmlldy5maW5kVmlld0J5SWQoUi5pZC5saWdodF8yX3N3aXRjaCk7CiAgICAgICAgbGlnaHQzU3dpdGNoID0gdmlldy5maW5kVmlld0J5SWQoUi5pZC5saWdodF8zX3N3aXRjaCk7CgogICAgICAgIHNoYW4xU3dpdGNoID0gdmlldy5maW5kVmlld0J5SWQoUi5pZC5zaGFuXzFfc3dpdGNoX2J1dHRvbik7CiAgICAgICAgc2hhbjJTd2l0Y2ggPSB2aWV3LmZpbmRWaWV3QnlJZChSLmlkLnNoYW5fMl9zd2l0Y2hfYnV0dG9uKTsKICAgICAgICBzaGFuM1N3aXRjaCA9IHZpZXcuZmluZFZpZXdCeUlkKFIuaWQuc2hhbl8zX3N3aXRjaF9idXR0b24pOwogICAgICAgIHNoYW40U3dpdGNoID0gdmlldy5maW5kVmlld0J5SWQoUi5pZC5zaGFuXzRfc3dpdGNoX2J1dHRvbik7CgogICAgICAgIC8vIOaOp+WItuaMiemSrgogICAgICAgIGJ0bkFsbE9uID0gdmlldy5maW5kVmlld0J5SWQoUi5pZC5idG5fYWxsX29uKTsKICAgICAgICBidG5BbGxPZmYgPSB2aWV3LmZpbmRWaWV3QnlJZChSLmlkLmJ0bl9hbGxfb2ZmKTsKCiAgICAgICAgTG9nLmQoVEFHLCAi6K6+5aSH5o6n5Yi255WM6Z2i6KeG5Zu+5Yid5aeL5YyW5a6M5oiQIik7CiAgICB9CgogICAgcHJpdmF0ZSB2b2lkIHNldHVwT2tIdHRwKCl7CiAgICAgICAgb2tIdHRwTWFuYWdlciA9IE9rSHR0cE1hbmFnZXIuZ2V0SW5zdGFuY2UoKTsKICAgICAgICBMb2cuZChUQUcsIk9rSHR0cOeuoeeQhuWZqOWIneWni+WMluWujOaIkCIpOwoKICAgICAgICAvLyDlhYjlgZrnvZHnu5zoh6rmo4DvvIzlho3ojrflj5ZUb2tlbgogICAgICAgIGNoZWNrU2VydmVyQW5kTG9naW4oKTsKICAgIH0KCiAgICAvKioKICAgICAqIOe9kee7nOiHquajgCArIOeZu+W9lQogICAgICovCiAgICBwcml2YXRlIHZvaWQgY2hlY2tTZXJ2ZXJBbmRMb2dpbigpIHsKICAgICAgICBmaW5hbCBTdHJpbmcgaG9zdCA9IE1zZ0RhdGEuY2xvdWRJcDsKICAgICAgICBmaW5hbCBpbnQgcG9ydDsKICAgICAgICB0cnkgewogICAgICAgICAgICBwb3J0ID0gSW50ZWdlci5wYXJzZUludChNc2dEYXRhLnRiSHR0cFBvcnQpOwogICAgICAgIH0gY2F0Y2ggKE51bWJlckZvcm1hdEV4Y2VwdGlvbiBlKSB7CiAgICAgICAgICAgIHNob3dFcnJvckRpYWxvZygi6YWN572u6ZSZ6K+vIiwgIkhUVFDnq6/lj6PphY3nva7ml6DmlYg6ICIgKyBNc2dEYXRhLnRiSHR0cFBvcnQpOwogICAgICAgICAgICByZXR1cm47CiAgICAgICAgfQoKICAgICAgICAvLyDlkI7lj7Dnur/nqIvlgZrov57pgJrmgKfmo4DmtYvvvIzpgb/lhY3pmLvloZ4gVUkKICAgICAgICBFeGVjdXRvclNlcnZpY2UgZXhlY3V0b3IgPSBFeGVjdXRvcnMubmV3U2luZ2xlVGhyZWFkRXhlY3V0b3IoKTsKICAgICAgICBleGVjdXRvci5leGVjdXRlKCgpIC0+IHsKICAgICAgICAgICAgZmluYWwgU3RyaW5nIHJlYWNoYWJsZUVycm9yID0gb2tIdHRwTWFuYWdlci5jaGVja1NlcnZlclJlYWNoYWJsZShob3N0LCBwb3J0LCA1MDAwKTsKICAgICAgICAgICAgbmV3IEhhbmRsZXIoTG9vcGVyLmdldE1haW5Mb29wZXIoKSkucG9zdCgoKSAtPiB7CiAgICAgICAgICAgICAgICBpZiAocmVhY2hhYmxlRXJyb3IgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgICAgIC8vIOe9kee7nOS4jemAmgogICAgICAgICAgICAgICAgICAgIHNob3dFcnJvckRpYWxvZygKICAgICAgICAgICAgICAgICAgICAgICAgIue9kee7nOi/nuaOpeWksei0pSIsCiAgICAgICAgICAgICAgICAgICAgICAgICLml6Dms5Xov57mjqXliLDmnI3liqHlmajvvJpcbmh0dHA6Ly8iICsgaG9zdCArICI6IiArIHBvcnQgKyAiXG5cbiIgKyByZWFjaGFibGVFcnJvciArCiAgICAgICAgICAgICAgICAgICAgICAgICJcblxu5Y+v6IO95Y6f5Zug77yaXG4xLiDmiYvmnLrlkozmnI3liqHlmajkuI3lnKjlkIzkuIBXaUZpXG4yLiDmnI3liqHlmahJUC/nq6/lj6PloavplJlcbjMuIFdpRmnlvIDlkK/kuoZBUOmalOemu1xuNC4g5pyN5Yqh5Zmo5rKh5byA5py65oiW6Ziy54Gr5aKZ5oum5oiqIgogICAgICAgICAgICAgICAgICAgICk7CiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIC8vIOe9kee7nOmAmu+8jOWwneivleeZu+W9leiOt+WPllRva2VuCiAgICAgICAgICAgICAgICAgICAgTG9nLmQoVEFHLCAi5pyN5Yqh5Zmo5Y+v6L6+77yM5byA5aeL6I635Y+WVG9rZW4iKTsKICAgICAgICAgICAgICAgICAgICBnZXROZXdUb2tlbihNc2dEYXRhLnRiVXNlck5hbWUsIE1zZ0RhdGEudGJQYXNzKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfSk7CiAgICAgICAgfSk7CiAgICAgICAgZXhlY3V0b3Iuc2h1dGRvd24oKTsKICAgIH0KCiAgICAvKioKICAgICAqIOW8ueWHuumUmeivr+ivpuaDheWvueivneahhgogICAgICovCiAgICBwcml2YXRlIHZvaWQgc2hvd0Vycm9yRGlhbG9nKFN0cmluZyB0aXRsZSwgU3RyaW5nIG1lc3NhZ2UpIHsKICAgICAgICBpZiAoZ2V0Q29udGV4dCgpID09IG51bGwpIHJldHVybjsKICAgICAgICB0cnkgewogICAgICAgICAgICBuZXcgQWxlcnREaWFsb2cuQnVpbGRlcihnZXRDb250ZXh0KCkpCiAgICAgICAgICAgICAgICAgICAgLnNldFRpdGxlKHRpdGxlKQogICAgICAgICAgICAgICAgICAgIC5zZXRNZXNzYWdlKG1lc3NhZ2UpCiAgICAgICAgICAgICAgICAgICAgLnNldFBvc2l0aXZlQnV0dG9uKCLnn6XpgZPkuoYiLCBudWxsKQogICAgICAgICAgICAgICAgICAgIC5zZXRDYW5jZWxhYmxlKGZhbHNlKQogICAgICAgICAgICAgICAgICAgIC5zaG93KCk7CiAgICAgICAgfSBjYXRjaCAoRXhjZXB0aW9uIGUpIHsKICAgICAgICAgICAgTG9nLmUoVEFHLCAi5by556qX5aSx6LSlOiAiICsgZS5nZXRNZXNzYWdlKCkpOwogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIOWIpOaWrVRva2Vu5piv5ZCm5Y+v55So77yM5Li656m65YiZ6YeN5paw6I635Y+W5LiA5qyhCiAgICAgKi8KICAgIHByaXZhdGUgYm9vbGVhbiBpc1Rva2VuUmVhZHkoKSB7CiAgICAgICAgaWYgKEpXVF9UT0tFTiA9PSBudWxsIHx8IEpXVF9UT0tFTi5pc0VtcHR5KCkpIHsKICAgICAgICAgICAgTG9nLncoVEFHLCAiVG9rZW7kuLrnqbrvvIzlsJ3or5Xph43mlrDojrflj5YiKTsKICAgICAgICAgICAgZ2V0TmV3VG9rZW4oTXNnRGF0YS50YlVzZXJOYW1lLCBNc2dEYXRhLnRiUGFzcyk7CiAgICAgICAgICAgIGlmIChnZXRBY3Rpdml0eSgpICE9IG51bGwpIHsKICAgICAgICAgICAgICAgIGdldEFjdGl2aXR5KCkucnVuT25VaVRocmVhZCgoKSAtPgogICAgICAgICAgICAgICAgICAgICAgICBUb2FzdC5tYWtlVGV4dChnZXRDb250ZXh0KCksICLmraPlnKjnmbvlvZXmnI3liqHlmajvvIzor7fnqI3lkI7ph43or5UiLCBUb2FzdC5MRU5HVEhfU0hPUlQpLnNob3coKQogICAgICAgICAgICAgICAgKTsKICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4gZmFsc2U7CiAgICAgICAgfQogICAgICAgIHJldHVybiB0cnVlOwogICAgfQoKICAgIHByaXZhdGUgdm9pZCBzZXR1cExpc3RlbmVycygpIHsKICAgICAgICAvLyDnga/lhYnlvIDlhbPnm5HlkKwgLSDkvb/nlKhIVFRQIFJQQ+WPkemAge+8jOS9huS/neeVmU1RVFTnm5HlkKwKICAgICAgICBzZXR1cFN3aXRjaExpc3RlbmVyKGxpZ2h0MVN3aXRjaCwgImRlbmdfMSIpOwogICAgICAgIHNldHVwU3dpdGNoTGlzdGVuZXIobGlnaHQyU3dpdGNoLCAiZGVuZ18yIik7CiAgICAgICAgc2V0dXBTd2l0Y2hMaXN0ZW5lcihsaWdodDNTd2l0Y2gsICJkZW5nXzMiKTsKCiAgICAgICAgLy8g6aOO5omH5oyJ6ZKu55uR5ZCsIC0g5Y+q6ZyA6KaB5Y+R6YCB5ZG95Luk77yM5LiN6ZyA6KaB54q25oCB566h55CGCiAgICAgICAgc2V0dXBGYW5CdXR0b25MaXN0ZW5lcihzaGFuMVN3aXRjaCwgInNoYW5fMSIsIHRydWUpOwogICAgICAgIHNldHVwRmFuQnV0dG9uTGlzdGVuZXIoc2hhbjJTd2l0Y2gsICJzaGFuXzIiLCB0cnVlKTsKICAgICAgICBzZXR1cEZhbkJ1dHRvbkxpc3RlbmVyKHNoYW4zU3dpdGNoLCAic2hhbl8zIiwgdHJ1ZSk7CiAgICAgICAgc2V0dXBGYW5CdXR0b25MaXN0ZW5lcihzaGFuNFN3aXRjaCwgInNoYW5fNCIsIGZhbHNlKTsKCiAgICAgICAgLy8g5om56YeP5o6n5Yi25oyJ6ZKuCiAgICAgICAgYnRuQWxsT24uc2V0T25DbGlja0xpc3RlbmVyKHYgLT4gY29udHJvbEFsbERldmljZXModHJ1ZSkpOwogICAgICAgIGJ0bkFsbE9mZi5zZXRPbkNsaWNrTGlzdGVuZXIodiAtPiBjb250cm9sQWxsRGV2aWNlcyhmYWxzZSkpOwogICAgfQoKICAgIC8qKgogICAgICog6K6+572u6aOO5omH5oyJ6ZKu55uR5ZCs5ZmoIC0g5Y+q6ZyA6KaB5Zyo5oyJ5LiL5pe25Y+R6YCB5ZG95LukCiAgICAgKi8KICAgIHByaXZhdGUgdm9pZCBzZXR1cEZhbkJ1dHRvbkxpc3RlbmVyKEJ1dHRvbiBidXR0b24sIFN0cmluZyBkZXZpY2VJZCwgYm9vbGVhbiBzdGF0ZSkgewogICAgICAgIGJ1dHRvbi5zZXRPbkNsaWNrTGlzdGVuZXIodiAtPiB7CiAgICAgICAgICAgIHNlbmRGYW5Db250cm9sQ29tbWFuZChkZXZpY2VJZCwgc3RhdGUpOwogICAgICAgIH0pOwogICAgfQoKICAgIC8qKgogICAgICog5Y+R6YCB6aOO5omH5o6n5Yi25ZG95LukIC0g566A5YyW55qE54mI5pys77yM5Y+q5Y+R6YCB5ZG95Luk5LiN5aSE55CG54q25oCBCiAgICAgKi8KICAgIHByaXZhdGUgdm9pZCBzZW5kRmFuQ29udHJvbENvbW1hbmQoU3RyaW5nIGRldmljZUlkLCBib29sZWFuIHN0YXRlKSB7CiAgICAgICAgaWYgKCFpc1Rva2VuUmVhZHkoKSkgewogICAgICAgICAgICByZXR1cm47CiAgICAgICAgfQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIEpTT05PYmplY3QgcGFyYW1zID0gbmV3IEpTT05PYmplY3QoKTsKICAgICAgICAgICAgcGFyYW1zLnB1dCgidGFnIiwgZGV2aWNlSWQpOwogICAgICAgICAgICBwYXJhbXMucHV0KCJ2YWx1ZSIsIHN0YXRlKTsKCiAgICAgICAgICAgIG9rSHR0cE1hbmFnZXIuc2VuZE9uZVdheVJwY0NvbW1hbmQoCiAgICAgICAgICAgICAgICAgICAgZ2V0VGJVcmwoKSwKICAgICAgICAgICAgICAgICAgICBHQVRFV0FZX0RFVklDRV9JRCwKICAgICAgICAgICAgICAgICAgICBKV1RfVE9LRU4sCiAgICAgICAgICAgICAgICAgICAgInNldFZhbHVlIiwKICAgICAgICAgICAgICAgICAgICBwYXJhbXMsCiAgICAgICAgICAgICAgICAgICAgbmV3IE9rSHR0cE1hbmFnZXIuSHR0cENhbGxiYWNrKCkgewogICAgICAgICAgICAgICAgICAgICAgICBAT3ZlcnJpZGUKICAgICAgICAgICAgICAgICAgICAgICAgcHVibGljIHZvaWQgb25TdWNjZXNzKFN0cmluZyByZXNwb25zZSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgTG9nLmQoVEFHLCAi6aOO5omH5o6n5Yi25ZG95Luk5Y+R6YCB5oiQ5YqfOiAiICsgZGV2aWNlSWQgKyAiIC0+ICIgKyBzdGF0ZSk7CiAgICAgICAgICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICAgICAgICAgIEBPdmVycmlkZQogICAgICAgICAgICAgICAgICAgICAgICBwdWJsaWMgdm9pZCBvbkVycm9yKFN0cmluZyBlcnJvck1lc3NhZ2UpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIExvZy5lKFRBRywgIumjjuaJh+aOp+WItuWRveS7pOWPkemAgeWksei0pTogIiArIGRldmljZUlkICsgIiwg6ZSZ6K+vOiAiICsgZXJyb3JNZXNzYWdlKTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChnZXRBY3Rpdml0eSgpICE9IG51bGwpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBnZXRBY3Rpdml0eSgpLnJ1bk9uVWlUaHJlYWQoKCkgLT4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFRvYXN0Lm1ha2VUZXh0KGdldENvbnRleHQoKSwgIuaOp+WItuWksei0pTogIiArIGVycm9yTWVzc2FnZSwgVG9hc3QuTEVOR1RIX1NIT1JUKS5zaG93KCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICApOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfSk7CgogICAgICAgICAgICBMb2cuZChUQUcsICLlj5HpgIHpo47miYfmjqfliLblkb3ku6Q6ICIgKyBkZXZpY2VJZCArICIgLT4gIiArIHN0YXRlKTsKCiAgICAgICAgfSBjYXRjaCAoSlNPTkV4Y2VwdGlvbiBlKSB7CiAgICAgICAgICAgIExvZy5lKFRBRywgIuaehOW7uumjjuaJh+aOp+WItuWRveS7pEpTT07plJnor686ICIgKyBlLmdldE1lc3NhZ2UoKSk7CiAgICAgICAgfQogICAgfQogICAgLyoqCiAgICAgKiDorr7nva7lvIDlhbPnm5HlkKzlmaggLSDkvb/nlKhIVFRQ5Y+R6YCB5L2G5L+d55WZTVFUVOebkeWQrOWKn+iDvQogICAgICovCiAgICBwcml2YXRlIHZvaWQgc2V0dXBTd2l0Y2hMaXN0ZW5lcihTd2l0Y2hNYXRlcmlhbCBzd2l0Y2hWaWV3LCBTdHJpbmcgZGV2aWNlSWQpIHsKICAgICAgICBzd2l0Y2hWaWV3LnNldE9uQ2hlY2tlZENoYW5nZUxpc3RlbmVyKG5ldyBDb21wb3VuZEJ1dHRvbi5PbkNoZWNrZWRDaGFuZ2VMaXN0ZW5lcigpIHsKICAgICAgICAgICAgQE92ZXJyaWRlCiAgICAgICAgICAgIHB1YmxpYyB2b2lkIG9uQ2hlY2tlZENoYW5nZWQoQ29tcG91bmRCdXR0b24gYnV0dG9uVmlldywgYm9vbGVhbiBpc0NoZWNrZWQpIHsKICAgICAgICAgICAgICAgIHNlbmRIdHRwQ29udHJvbENvbW1hbmQoZGV2aWNlSWQsIGlzQ2hlY2tlZCwgc3dpdGNoVmlldyk7CiAgICAgICAgICAgIH0KICAgICAgICB9KTsKICAgIH0KCiAgICAvKioKICAgICAqIOWPkemAgUhUVFDmjqfliLblkb3ku6TliLBUaGluZ3Nib2FyZAogICAgICovCiAgICBwcml2YXRlIHZvaWQgc2VuZEh0dHBDb250cm9sQ29tbWFuZChTdHJpbmcgZGV2aWNlSWQsIGJvb2xlYW4gc3RhdGUsIFN3aXRjaE1hdGVyaWFsIHN3aXRjaFZpZXcpIHsKICAgICAgICBpZiAoIWlzVG9rZW5SZWFkeSgpKSB7CiAgICAgICAgICAgIHJldHVybjsKICAgICAgICB9CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgSlNPTk9iamVjdCBwYXJhbXMgPSBuZXcgSlNPTk9iamVjdCgpOwogICAgICAgICAgICBwYXJhbXMucHV0KCJ0YWciLCBkZXZpY2VJZCk7CiAgICAgICAgICAgIHBhcmFtcy5wdXQoInZhbHVlIiwgc3RhdGUpOwogICAgICAgICAgICAvL3BhcmFtcy5wdXQoInRpbWVzdGFtcCIsIFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpKTsKCiAgICAgICAgICAgIG9rSHR0cE1hbmFnZXIuc2VuZE9uZVdheVJwY0NvbW1hbmQoCiAgICAgICAgICAgICAgICAgICAgZ2V0VGJVcmwoKSwKICAgICAgICAgICAgICAgICAgICBHQVRFV0FZX0RFVklDRV9JRCwKICAgICAgICAgICAgICAgICAgICBKV1RfVE9LRU4sCiAgICAgICAgICAgICAgICAgICAgInNldFZhbHVlIiwKICAgICAgICAgICAgICAgICAgICBwYXJhbXMsCiAgICAgICAgICAgICAgICAgICAgbmV3IE9rSHR0cE1hbmFnZXIuSHR0cENhbGxiYWNrKCkgewogICAgICAgICAgICAgICAgICAgICAgICBAT3ZlcnJpZGUKICAgICAgICAgICAgICAgICAgICAgICAgcHVibGljIHZvaWQgb25TdWNjZXNzKFN0cmluZyByZXNwb25zZSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgTG9nLmQoVEFHLCAiSFRUUOaOp+WItuWRveS7pOWPkemAgeaIkOWKnzogIiArIGRldmljZUlkICsgIiAtPiAiICsgc3RhdGUpOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGdldEFjdGl2aXR5KCkgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGdldEFjdGl2aXR5KCkucnVuT25VaVRocmVhZCgoKSAtPiB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChtYWluQWN0aXZpdHkgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvL21haW5BY3Rpdml0eS5zaG93VG9hc3QoZGV2aWNlSWQgKyAiICIgKyAoc3RhdGUgPyAi5byA5ZCvIiA6ICLlhbPpl60iKSk7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB9KTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgICAgICAgICAgQE92ZXJyaWRlCiAgICAgICAgICAgICAgICAgICAgICAgIHB1YmxpYyB2b2lkIG9uRXJyb3IoU3RyaW5nIGVycm9yTWVzc2FnZSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgTG9nLmUoVEFHLCAiSFRUUOaOp+WItuWRveS7pOWPkemAgeWksei0pTogIiArIGRldmljZUlkICsgIiwg6ZSZ6K+vOiAiICsgZXJyb3JNZXNzYWdlKTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChnZXRBY3Rpdml0eSgpICE9IG51bGwpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBnZXRBY3Rpdml0eSgpLnJ1bk9uVWlUaHJlYWQoKCkgLT4gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyDmgaLlpI3lvIDlhbPliLDkuYvliY3nmoTnirbmgIHvvIjlm6DkuLrmjqfliLblpLHotKXvvIkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc3dpdGNoVmlldy5zZXRPbkNoZWNrZWRDaGFuZ2VMaXN0ZW5lcihudWxsKTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc3dpdGNoVmlldy5zZXRDaGVja2VkKCFzdGF0ZSk7IC8vIOaBouWkjeWIsOS5i+WJjeeahOeKtuaAgQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzZXR1cFN3aXRjaExpc3RlbmVyKHN3aXRjaFZpZXcsIGRldmljZUlkKTsKCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChtYWluQWN0aXZpdHkgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy9tYWluQWN0aXZpdHkuc2hvd1RvYXN0KCLmjqfliLblpLHotKU6ICIgKyBlcnJvck1lc3NhZ2UpOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfSk7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9KTsKCiAgICAgICAgICAgIExvZy5kKFRBRywgIuWPkemAgUhUVFDmjqfliLblkb3ku6Q6ICIgKyBkZXZpY2VJZCArICIgLT4gIiArIHN0YXRlKTsKCiAgICAgICAgfSBjYXRjaCAoSlNPTkV4Y2VwdGlvbiBlKSB7CiAgICAgICAgICAgIExvZy5lKFRBRywgIuaehOW7uuaOp+WItuWRveS7pEpTT07plJnor686ICIgKyBlLmdldE1lc3NhZ2UoKSk7CiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICog6I635Y+W5paw55qESldUIFRva2VuCiAgICAgKi8KICAgIHByaXZhdGUgdm9pZCBnZXROZXdUb2tlbihTdHJpbmcgdXNlcm5hbWUsIFN0cmluZyBwYXNzd29yZCkgewogICAgICAgIG9rSHR0cE1hbmFnZXIuZ2V0Snd0VG9rZW4oCiAgICAgICAgICAgICAgICBnZXRUYlVybCgpLAogICAgICAgICAgICAgICAgdXNlcm5hbWUsCiAgICAgICAgICAgICAgICBwYXNzd29yZCwKICAgICAgICAgICAgICAgIG5ldyBPa0h0dHBNYW5hZ2VyLkh0dHBDYWxsYmFjaygpIHsKICAgICAgICAgICAgICAgICAgICBAT3ZlcnJpZGUKICAgICAgICAgICAgICAgICAgICBwdWJsaWMgdm9pZCBvblN1Y2Nlc3MoU3RyaW5nIHRva2VuKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIExvZy5kKFRBRywgIuiOt+WPllRva2Vu5oiQ5YqfIik7CiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChpc0FkZGVkKCkgJiYgZ2V0QWN0aXZpdHkoKSAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBnZXRBY3Rpdml0eSgpLnJ1bk9uVWlUaHJlYWQoKCkgLT4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgVG9hc3QubWFrZVRleHQoZ2V0Q29udGV4dCgpLCAiVG9rZW7ojrflj5bmiJDlip8iLCBUb2FzdC5MRU5HVEhfU0hPUlQpLnNob3coKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgKTsKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICBKV1RfVE9LRU4gPSB0b2tlbjsgLy8g5pu05pawVG9rZW4KICAgICAgICAgICAgICAgICAgICAgICAgLy8g5Y+v5Lul5L+d5a2Y5YiwU2hhcmVkUHJlZmVyZW5jZXMKICAgICAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgICAgIEBPdmVycmlkZQogICAgICAgICAgICAgICAgICAgIHB1YmxpYyB2b2lkIG9uRXJyb3IoU3RyaW5nIGVycm9yTWVzc2FnZSkgewogICAgICAgICAgICAgICAgICAgICAgICBMb2cuZShUQUcsICLojrflj5ZUb2tlbuWksei0pTogIiArIGVycm9yTWVzc2FnZSk7CiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChpc0FkZGVkKCkgJiYgZ2V0QWN0aXZpdHkoKSAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBnZXRBY3Rpdml0eSgpLnJ1bk9uVWlUaHJlYWQoKCkgLT4gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFN0cmluZyBhZHZpY2U7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGVycm9yTWVzc2FnZS5jb250YWlucygiNDAxIikgfHwgZXJyb3JNZXNzYWdlLmNvbnRhaW5zKCJVbmF1dGhvcml6ZWQiKSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBhZHZpY2UgPSAiXG5cbuWOn+WboO+8mui0puWPt+aIluWvhueggemUmeivr+OAglxu6K+35Zyo44CM5L+h5oGv6YWN572u44CN6YeM5qC45a+5IFRoaW5nc0JvYXJkIOi0puWPt+WvhueggeOAgiI7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfSBlbHNlIGlmIChlcnJvck1lc3NhZ2UuY29udGFpbnMoIjQwNCIpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFkdmljZSA9ICJcblxu5Y6f5Zug77ya5o6l5Y+j6Lev5b6E6ZSZ6K+vKDQwNCnjgIJcbuivt+ehruiupOacjeWKoeWZqOerr+WPo+aYr+WQpuS4uiA4MDgw44CCIjsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB9IGVsc2UgaWYgKGVycm9yTWVzc2FnZS5jb250YWlucygi572R57ucIikgfHwgZXJyb3JNZXNzYWdlLmNvbnRhaW5zKCJ0aW1lb3V0IikgfHwgZXJyb3JNZXNzYWdlLmNvbnRhaW5zKCJjb25uZWN0IikpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgYWR2aWNlID0gIlxuXG7ljp/lm6DvvJrnvZHnu5zov57mjqXlpLHotKXjgIJcbuivt+ehruiupOaJi+acuuS4juacjeWKoeWZqOWcqOWQjOS4gFdpRmnvvIzkuJTmnI3liqHlmajlt7LlvIDmnLrjgIIiOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFkdmljZSA9ICIiOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzaG93RXJyb3JEaWFsb2coIlRva2VuIOiOt+WPluWksei0pSIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAi6ZSZ6K+v5L+h5oGv77yaIiArIGVycm9yTWVzc2FnZSArIGFkdmljZSArCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAiXG5cbuacjeWKoeWZqOWcsOWdgO+8mmh0dHA6Ly8iICsgTXNnRGF0YS5jbG91ZElwICsgIjoiICsgTXNnRGF0YS50Ykh0dHBQb3J0ICsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICJcbui0puWPt++8miIgKyBNc2dEYXRhLnRiVXNlck5hbWUpOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgfSk7CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9KTsKICAgIH0KCiAgICAvKioKICAgICAqIOaJuemHj+aOp+WItuiuvuWkhwogICAgICovCiAgICBwcml2YXRlIHZvaWQgY29udHJvbEFsbERldmljZXMoYm9vbGVhbiB0dXJuT24pIHsKICAgICAgICAvLyDmibnph4/lj5HpgIHmiYDmnInorr7lpIfnmoTmjqfliLblkb3ku6QKICAgICAgICBTdHJpbmdbXSBsaWdodERldmljZXMgPSB7ImRlbmdfNCJ9OwoKCiAgICAgICAgLy8g5o6n5Yi25omA5pyJ54Gv5YWJCiAgICAgICAgZm9yIChTdHJpbmcgZGV2aWNlIDogbGlnaHREZXZpY2VzKSB7CiAgICAgICAgICAgIHNlbmRCYXRjaENvbnRyb2xDb21tYW5kKGRldmljZSwgdHVybk9uKTsKICAgICAgICB9CgoKCiAgICAgICAgLy8g5pu05pawVUnnirbmgIEKICAgICAgICB1cGRhdGVBbGxTd2l0Y2hlc1N0YXRlKHR1cm5Pbik7CgogICAgICAgIExvZy5kKFRBRywgIuaJuemHj+aOp+WItuiuvuWkhzogIiArICh0dXJuT24gPyAi5YWo6YOo5byA5ZCvIiA6ICLlhajpg6jlhbPpl60iKSk7CiAgICB9CgogICAgLyoqCiAgICAgKiDmibnph4/mjqfliLblkb3ku6TvvIjkuI3lpITnkIZVSeeKtuaAgeaBouWkje+8iQogICAgICovCiAgICBwcml2YXRlIHZvaWQgc2VuZEJhdGNoQ29udHJvbENvbW1hbmQoU3RyaW5nIGRldmljZUlkLCBib29sZWFuIHN0YXRlKSB7CiAgICAgICAgaWYgKCFpc1Rva2VuUmVhZHkoKSkgewogICAgICAgICAgICByZXR1cm47CiAgICAgICAgfQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIEpTT05PYmplY3QgcGFyYW1zID0gbmV3IEpTT05PYmplY3QoKTsKICAgICAgICAgICAgcGFyYW1zLnB1dCgidGFnIiwgZGV2aWNlSWQpOwogICAgICAgICAgICBwYXJhbXMucHV0KCJ2YWx1ZSIsIHN0YXRlKTsKICAgICAgICAgICAgLy9wYXJhbXMucHV0KCJ0aW1lc3RhbXAiLCBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKSk7CgogICAgICAgICAgICBva0h0dHBNYW5hZ2VyLnNlbmRPbmVXYXlScGNDb21tYW5kKAogICAgICAgICAgICAgICAgICAgIGdldFRiVXJsKCksCiAgICAgICAgICAgICAgICAgICAgR0FURVdBWV9ERVZJQ0VfSUQsCiAgICAgICAgICAgICAgICAgICAgSldUX1RPS0VOLAogICAgICAgICAgICAgICAgICAgICJzZXRWYWx1ZSIsCiAgICAgICAgICAgICAgICAgICAgcGFyYW1zLAogICAgICAgICAgICAgICAgICAgIG5ldyBPa0h0dHBNYW5hZ2VyLkh0dHBDYWxsYmFjaygpIHsKICAgICAgICAgICAgICAgICAgICAgICAgQE92ZXJyaWRlCiAgICAgICAgICAgICAgICAgICAgICAgIHB1YmxpYyB2b2lkIG9uU3VjY2VzcyhTdHJpbmcgcmVzcG9uc2UpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIExvZy5kKFRBRywgIuaJuemHj+aOp+WItuWRveS7pOWPkemAgeaIkOWKnzogIiArIGRldmljZUlkICsgIiAtPiAiICsgc3RhdGUpOwogICAgICAgICAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgICAgICAgICBAT3ZlcnJpZGUKICAgICAgICAgICAgICAgICAgICAgICAgcHVibGljIHZvaWQgb25FcnJvcihTdHJpbmcgZXJyb3JNZXNzYWdlKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBMb2cuZShUQUcsICLmibnph4/mjqfliLblkb3ku6Tlj5HpgIHlpLHotKU6ICIgKyBkZXZpY2VJZCArICIsIOmUmeivrzogIiArIGVycm9yTWVzc2FnZSk7CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9KTsKCiAgICAgICAgfSBjYXRjaCAoSlNPTkV4Y2VwdGlvbiBlKSB7CiAgICAgICAgICAgIExvZy5lKFRBRywgIuaehOW7uuaJuemHj+aOp+WItuWRveS7pEpTT07plJnor686ICIgKyBlLmdldE1lc3NhZ2UoKSk7CiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICog5pu05paw5omA5pyJ5byA5YWz54q25oCB77yI5LiN6Kem5Y+RUlBD6LCD55So77yJCiAgICAgKi8KICAgIHByaXZhdGUgdm9pZCB1cGRhdGVBbGxTd2l0Y2hlc1N0YXRlKGJvb2xlYW4gc3RhdGUpIHsKICAgICAgICBpZiAoZ2V0QWN0aXZpdHkoKSAhPSBudWxsKSB7CiAgICAgICAgICAgIGdldEFjdGl2aXR5KCkucnVuT25VaVRocmVhZCgoKSAtPiB7CiAgICAgICAgICAgICAgICAvLyDnp7vpmaTmiYDmnInnm5HlkKzlmagKICAgICAgICAgICAgICAgIHJlbW92ZUFsbFN3aXRjaExpc3RlbmVycygpOwoKICAgICAgICAgICAgICAgIC8vIOiuvue9ruaJgOacieW8gOWFs+eKtuaAgQogICAgICAgICAgICAgICAgbGlnaHQxU3dpdGNoLnNldENoZWNrZWQoc3RhdGUpOwogICAgICAgICAgICAgICAgbGlnaHQyU3dpdGNoLnNldENoZWNrZWQoc3RhdGUpOwogICAgICAgICAgICAgICAgbGlnaHQzU3dpdGNoLnNldENoZWNrZWQoc3RhdGUpOwoKCiAgICAgICAgICAgICAgICAvLyDph43mlrDorr7nva7nm5HlkKzlmagKICAgICAgICAgICAgICAgIHNldHVwQWxsU3dpdGNoTGlzdGVuZXJzKCk7CiAgICAgICAgICAgIH0pOwogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIOenu+mZpOaJgOacieW8gOWFs+ebkeWQrOWZqAogICAgICovCiAgICBwcml2YXRlIHZvaWQgcmVtb3ZlQWxsU3dpdGNoTGlzdGVuZXJzKCkgewogICAgICAgIGxpZ2h0MVN3aXRjaC5zZXRPbkNoZWNrZWRDaGFuZ2VMaXN0ZW5lcihudWxsKTsKICAgICAgICBsaWdodDJTd2l0Y2guc2V0T25DaGVja2VkQ2hhbmdlTGlzdGVuZXIobnVsbCk7CiAgICAgICAgbGlnaHQzU3dpdGNoLnNldE9uQ2hlY2tlZENoYW5nZUxpc3RlbmVyKG51bGwpOwoKICAgIH0KCiAgICAvKioKICAgICAqIOiuvue9ruaJgOacieW8gOWFs+ebkeWQrOWZqAogICAgICovCiAgICBwcml2YXRlIHZvaWQgc2V0dXBBbGxTd2l0Y2hMaXN0ZW5lcnMoKSB7CiAgICAgICAgc2V0dXBTd2l0Y2hMaXN0ZW5lcihsaWdodDFTd2l0Y2gsICJkZW5nXzEiKTsKICAgICAgICBzZXR1cFN3aXRjaExpc3RlbmVyKGxpZ2h0MlN3aXRjaCwgImRlbmdfMiIpOwogICAgICAgIHNldHVwU3dpdGNoTGlzdGVuZXIobGlnaHQzU3dpdGNoLCAiZGVuZ18zIik7CgogICAgfQoKICAgIC8qKgogICAgICog5aSE55CGTVFUVOa2iOaBryAtIOS/neeVmeatpOWKn+iDveeUqOS6juaOpeaUtuiuvuWkh+eKtuaAgeabtOaWsAogICAgICovCiAgICBwdWJsaWMgdm9pZCBoYW5kbGVNcXR0TWVzc2FnZShTdHJpbmcgdG9waWMsIFN0cmluZyBtZXNzYWdlKSB7CiAgICAgICAgLy9Mb2cuZChUQUcsICLlpITnkIborr7lpIfmjqfliLbmtojmga86ICIgKyB0b3BpYyk7CiAgICAgICAgTG9nLmQoVEFHLCLorr7lpIfkv6Hmga8iK21lc3NhZ2UpOwogICAgICAgIC8v6K6+5aSH5L+h5oGveyJkZW5nXzEiOiJ0cnVlIiwiZGVuZ18yIjoidHJ1ZSIsImRlbmdfMyI6InRydWUiLCJzaGFuXzEiOiJ0cnVlIiwic2hhbl8yIjoidHJ1ZSIsInNoYW5fMyI6InRydWUifQogICAgICAgIC8vIOi/memHjOWPr+S7peWkhOeQhuiuvuWkh+eKtuaAgeeahOWPjemmiOa2iOaBrwogICAgICAgIC8vIOS+i+Wmgu+8muW9k+iuvuWkh+eKtuaAgeaUueWPmOaXtu+8jOabtOaWsOW8gOWFs+eKtuaAgQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIEpTT05PYmplY3QganNvbiA9IG5ldyBKU09OT2JqZWN0KG1lc3NhZ2UpOwogICAgICAgICAgICBnZXRfZGV2aWNlX2pzb24oanNvbik7CiAgICAgICAgfSBjYXRjaCAoSlNPTkV4Y2VwdGlvbiBlKSB7CiAgICAgICAgICAgIExvZy5lKFRBRywgIuino+aekOiuvuWkh+eKtuaAgea2iOaBr+mUmeivrzogIiArIGUuZ2V0TWVzc2FnZSgpKTsKICAgICAgICB9CiAgICB9CgogICAgLy/lvZPkvaDpnIDopoHooajnpLog4oCc5LiA5Liq5pyq55+l57G75Z6L55qE5a+56LGh4oCdIOaXtu+8jOawuOi/nOeUqCBPYmplY3TvvIzogIzkuI3mmK8gT2JqZWN0cwogICAgcHJpdmF0ZSB2b2lkIGdldF9kZXZpY2VfanNvbihKU09OT2JqZWN0IGRhdGEpIHRocm93cyBKU09ORXhjZXB0aW9uIHsKICAgICAgICBJdGVyYXRvcjxTdHJpbmc+IGtleXMgPSBkYXRhLmtleXMoKTsKICAgICAgICB3aGlsZShrZXlzLmhhc05leHQoKSl7CiAgICAgICAgICAgIFN0cmluZyBkZXZpY2VJZCA9IGtleXMubmV4dCgpOwogICAgICAgICAgICBPYmplY3QgdmFsdWUgPSBkYXRhLmdldChkZXZpY2VJZCk7CiAgICAgICAgICAgIGJvb2xlYW4gc3RhdGUgPSBmYWxzZTsKICAgICAgICAgICAgaWYodmFsdWUgaW5zdGFuY2VvZiBCb29sZWFuKXsKICAgICAgICAgICAgICAgIHN0YXRlID0gKEJvb2xlYW4pdmFsdWU7CiAgICAgICAgICAgIH1lbHNlIGlmKHZhbHVlIGluc3RhbmNlb2YgU3RyaW5nKXsKICAgICAgICAgICAgICAgIFN0cmluZyBzdHJWYWx1ZSA9IChTdHJpbmcpIHZhbHVlOwogICAgICAgICAgICAgICAgc3RhdGUgPSAidHJ1ZSIuZXF1YWxzSWdub3JlQ2FzZShzdHJWYWx1ZSkgfHwgIjEiLmVxdWFscyhzdHJWYWx1ZSk7CiAgICAgICAgICAgIH1lbHNlIGlmICh2YWx1ZSBpbnN0YW5jZW9mIE51bWJlcikgewogICAgICAgICAgICAgICAgc3RhdGUgPSAoKE51bWJlcikgdmFsdWUpLmludFZhbHVlKCkgPT0gMTsKICAgICAgICAgICAgfQogICAgICAgICAgICBMb2cuZChUQUcsICLorr7lpIcgIiArIGRldmljZUlkICsgIiDnirbmgIE6ICIgKyBzdGF0ZSk7CiAgICAgICAgICAgIHVwZGF0ZURldmljZVN0YXR1cyhkZXZpY2VJZCxzdGF0ZSk7CiAgICAgICAgfQoKICAgIH0KICAgIC8qKgogICAgICog5pu05paw6K6+5aSH54q25oCBIC0g5L+d55WZ5q2k5Yqf6IO955So5LqOTVFUVOa2iOaBr+abtOaWsFVJCiAgICAgKi8KICAgIHByaXZhdGUgdm9pZCB1cGRhdGVEZXZpY2VTdGF0dXMoU3RyaW5nIGRldmljZUlkLCBib29sZWFuIHN0YXRlKSB7CiAgICAgICAgaWYgKGdldEFjdGl2aXR5KCkgIT0gbnVsbCkgewogICAgICAgICAgICBnZXRBY3Rpdml0eSgpLnJ1bk9uVWlUaHJlYWQoKCkgLT4gewogICAgICAgICAgICAgICAgU3dpdGNoTWF0ZXJpYWwgdGFyZ2V0U3dpdGNoID0gZ2V0U3dpdGNoQnlEZXZpY2VJZChkZXZpY2VJZCk7CiAgICAgICAgICAgICAgICBpZiAodGFyZ2V0U3dpdGNoICE9IG51bGwpIHsKICAgICAgICAgICAgICAgICAgICAvLyDnp7vpmaTnm5HlkKzlmajpgb/lhY3lvqrnjq/op6blj5EKICAgICAgICAgICAgICAgICAgICB0YXJnZXRTd2l0Y2guc2V0T25DaGVja2VkQ2hhbmdlTGlzdGVuZXIobnVsbCk7CiAgICAgICAgICAgICAgICAgICAgdGFyZ2V0U3dpdGNoLnNldENoZWNrZWQoc3RhdGUpOwogICAgICAgICAgICAgICAgICAgIC8vIOmHjeaWsOiuvue9ruebkeWQrOWZqAogICAgICAgICAgICAgICAgICAgIHNldHVwU3dpdGNoTGlzdGVuZXIodGFyZ2V0U3dpdGNoLCBkZXZpY2VJZCk7CgogICAgICAgICAgICAgICAgICAgIExvZy5kKFRBRywgIuabtOaWsOiuvuWkh+eKtuaAgTogIiArIGRldmljZUlkICsgIiAtPiAiICsgc3RhdGUpOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9KTsKICAgICAgICB9CiAgICB9CgogICAgLyoqCiAgICAgKiDmoLnmja7orr7lpIdJROiOt+WPluWvueW6lOeahFN3aXRjaAogICAgICovCiAgICBwcml2YXRlIFN3aXRjaE1hdGVyaWFsIGdldFN3aXRjaEJ5RGV2aWNlSWQoU3RyaW5nIGRldmljZUlkKSB7CiAgICAgICAgc3dpdGNoIChkZXZpY2VJZCkgewogICAgICAgICAgICBjYXNlICJkZW5nXzEiOgogICAgICAgICAgICAgICAgcmV0dXJuIGxpZ2h0MVN3aXRjaDsKICAgICAgICAgICAgY2FzZSAiZGVuZ18yIjoKICAgICAgICAgICAgICAgIHJldHVybiBsaWdodDJTd2l0Y2g7CiAgICAgICAgICAgIGNhc2UgImRlbmdfMyI6CiAgICAgICAgICAgICAgICByZXR1cm4gbGlnaHQzU3dpdGNoOwoKICAgICAgICAgICAgZGVmYXVsdDoKICAgICAgICAgICAgICAgIHJldHVybiBudWxsOwogICAgICAgIH0KICAgIH0KfQ==
+package com.example.project_mqtt;
+
+import android.os.Bundle;
+import android.os.Handler;
+import android.os.Looper;
+import android.util.Log;
+import android.view.LayoutInflater;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.Button;
+import android.widget.CompoundButton;
+import android.widget.Toast;
+
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+import androidx.appcompat.app.AlertDialog;
+import androidx.fragment.app.Fragment;
+
+import com.google.android.material.button.MaterialButton;
+import com.google.android.material.switchmaterial.SwitchMaterial;
+
+import org.json.JSONException;
+import org.json.JSONObject;
+import com.example.project_mqtt.utils.OkHttpManager;
+import com.example.project_mqtt.mqttService.data.MsgData;
+
+import java.util.Iterator;
+import java.util.Objects;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+
+public class DeviceControlFragment extends Fragment {
+
+    private static final String TAG = "DeviceControlFragment";
+    // -------------------------- HTTP RPC 配置 --------------------------
+
+    private static final String GATEWAY_DEVICE_ID = "YOUR_GATEWAY_DEVICE_ID"; // 网关设备 ID，运行时按实际 ThingsBoard 设备填写
+    private static String JWT_TOKEN = "";
+    // ------------------------------------------------------------------
+
+    /**
+     * 动态获取 ThingsBoard 服务器地址（每次调用读最新配置）
+     */
+    private String getTbUrl() {
+        return "http://" + MsgData.cloudIp + ":" + MsgData.tbHttpPort;
+    }
+
+    // 灯光开关
+    private SwitchMaterial light1Switch, light2Switch, light3Switch;
+    // 风扇开关
+    //private SwitchMaterial fan1Switch, fan2Switch, fan3Switch;
+
+    private Button shan1Switch,shan2Switch,shan3Switch,shan4Switch;
+    // 控制按钮
+    private MaterialButton btnAllOn, btnAllOff;
+
+    private MainActivity mainActivity;
+    private OkHttpManager okHttpManager;
+
+    @Nullable
+    @Override
+    public View onCreateView(@NonNull LayoutInflater inflater, @Nullable ViewGroup container, @Nullable Bundle savedInstanceState) {
+        View view = inflater.inflate(R.layout.fragment_device_control, container, false);
+        initViews(view);
+        setupListeners();
+        setupOkHttp();
+        return view;
+    }
+
+    @Override
+    public void onActivityCreated(@Nullable Bundle savedInstanceState) {
+        super.onActivityCreated(savedInstanceState);
+        mainActivity = (MainActivity) getActivity();
+    }
+
+    private void initViews(View view) {
+        // 灯光开关
+        light1Switch = view.findViewById(R.id.light_1_switch);
+        light2Switch = view.findViewById(R.id.light_2_switch);
+        light3Switch = view.findViewById(R.id.light_3_switch);
+
+        shan1Switch = view.findViewById(R.id.shan_1_switch_button);
+        shan2Switch = view.findViewById(R.id.shan_2_switch_button);
+        shan3Switch = view.findViewById(R.id.shan_3_switch_button);
+        shan4Switch = view.findViewById(R.id.shan_4_switch_button);
+
+        // 控制按钮
+        btnAllOn = view.findViewById(R.id.btn_all_on);
+        btnAllOff = view.findViewById(R.id.btn_all_off);
+
+        Log.d(TAG, "设备控制界面视图初始化完成");
+    }
+
+    private void setupOkHttp(){
+        okHttpManager = OkHttpManager.getInstance();
+        Log.d(TAG,"OkHttp管理器初始化完成");
+
+        // 先做网络自检，再获取Token
+        checkServerAndLogin();
+    }
+
+    /**
+     * 网络自检 + 登录
+     */
+    private void checkServerAndLogin() {
+        final String host = MsgData.cloudIp;
+        final int port;
+        try {
+            port = Integer.parseInt(MsgData.tbHttpPort);
+        } catch (NumberFormatException e) {
+            showErrorDialog("配置错误", "HTTP端口配置无效: " + MsgData.tbHttpPort);
+            return;
+        }
+
+        // 后台线程做连通性检测，避免阻塞 UI
+        ExecutorService executor = Executors.newSingleThreadExecutor();
+        executor.execute(() -> {
+            final String reachableError = okHttpManager.checkServerReachable(host, port, 5000);
+            new Handler(Looper.getMainLooper()).post(() -> {
+                if (reachableError != null) {
+                    // 网络不通
+                    showErrorDialog(
+                        "网络连接失败",
+                        "无法连接到服务器：\nhttp://" + host + ":" + port + "\n\n" + reachableError +
+                        "\n\n可能原因：\n1. 手机和服务器不在同一WiFi\n2. 服务器IP/端口填错\n3. WiFi开启了AP隔离\n4. 服务器没开机或防火墙拦截"
+                    );
+                } else {
+                    // 网络通，尝试登录获取Token
+                    Log.d(TAG, "服务器可达，开始获取Token");
+                    getNewToken(MsgData.tbUserName, MsgData.tbPass);
+                }
+            });
+        });
+        executor.shutdown();
+    }
+
+    /**
+     * 弹出错误详情对话框
+     */
+    private void showErrorDialog(String title, String message) {
+        if (getContext() == null) return;
+        try {
+            new AlertDialog.Builder(getContext())
+                    .setTitle(title)
+                    .setMessage(message)
+                    .setPositiveButton("知道了", null)
+                    .setCancelable(false)
+                    .show();
+        } catch (Exception e) {
+            Log.e(TAG, "弹窗失败: " + e.getMessage());
+        }
+    }
+
+    /**
+     * 判断Token是否可用，为空则重新获取一次
+     */
+    private boolean isTokenReady() {
+        if (JWT_TOKEN == null || JWT_TOKEN.isEmpty()) {
+            Log.w(TAG, "Token为空，尝试重新获取");
+            getNewToken(MsgData.tbUserName, MsgData.tbPass);
+            if (getActivity() != null) {
+                getActivity().runOnUiThread(() ->
+                        Toast.makeText(getContext(), "正在登录服务器，请稍后重试", Toast.LENGTH_SHORT).show()
+                );
+            }
+            return false;
+        }
+        return true;
+    }
+
+    private void setupListeners() {
+        // 灯光开关监听 - 使用HTTP RPC发送，但保留MQTT监听
+        setupSwitchListener(light1Switch, "deng_1");
+        setupSwitchListener(light2Switch, "deng_2");
+        setupSwitchListener(light3Switch, "deng_3");
+
+        // 风扇按钮监听 - 只需要发送命令，不需要状态管理
+        setupFanButtonListener(shan1Switch, "shan_1", true);
+        setupFanButtonListener(shan2Switch, "shan_2", true);
+        setupFanButtonListener(shan3Switch, "shan_3", true);
+        setupFanButtonListener(shan4Switch, "shan_4", false);
+
+        // 批量控制按钮
+        btnAllOn.setOnClickListener(v -> controlAllDevices(true));
+        btnAllOff.setOnClickListener(v -> controlAllDevices(false));
+    }
+
+    /**
+     * 设置风扇按钮监听器 - 只需要在按下时发送命令
+     */
+    private void setupFanButtonListener(Button button, String deviceId, boolean state) {
+        button.setOnClickListener(v -> {
+            sendFanControlCommand(deviceId, state);
+        });
+    }
+
+    /**
+     * 发送风扇控制命令 - 简化的版本，只发送命令不处理状态
+     */
+    private void sendFanControlCommand(String deviceId, boolean state) {
+        if (!isTokenReady()) {
+            return;
+        }
+        try {
+            JSONObject params = new JSONObject();
+            params.put("tag", deviceId);
+            params.put("value", state);
+
+            okHttpManager.sendOneWayRpcCommand(
+                    getTbUrl(),
+                    GATEWAY_DEVICE_ID,
+                    JWT_TOKEN,
+                    "setValue",
+                    params,
+                    new OkHttpManager.HttpCallback() {
+                        @Override
+                        public void onSuccess(String response) {
+                            Log.d(TAG, "风扇控制命令发送成功: " + deviceId + " -> " + state);
+                        }
+
+                        @Override
+                        public void onError(String errorMessage) {
+                            Log.e(TAG, "风扇控制命令发送失败: " + deviceId + ", 错误: " + errorMessage);
+                            if (getActivity() != null) {
+                                getActivity().runOnUiThread(() ->
+                                        Toast.makeText(getContext(), "控制失败: " + errorMessage, Toast.LENGTH_SHORT).show()
+                                );
+                            }
+                        }
+                    });
+
+            Log.d(TAG, "发送风扇控制命令: " + deviceId + " -> " + state);
+
+        } catch (JSONException e) {
+            Log.e(TAG, "构建风扇控制命令JSON错误: " + e.getMessage());
+        }
+    }
+    /**
+     * 设置开关监听器 - 使用HTTP发送但保留MQTT监听功能
+     */
+    private void setupSwitchListener(SwitchMaterial switchView, String deviceId) {
+        switchView.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
+            @Override
+            public void onCheckedChanged(CompoundButton buttonView, boolean isChecked) {
+                sendHttpControlCommand(deviceId, isChecked, switchView);
+            }
+        });
+    }
+
+    /**
+     * 发送HTTP控制命令到Thingsboard
+     */
+    private void sendHttpControlCommand(String deviceId, boolean state, SwitchMaterial switchView) {
+        if (!isTokenReady()) {
+            return;
+        }
+        try {
+            JSONObject params = new JSONObject();
+            params.put("tag", deviceId);
+            params.put("value", state);
+            //params.put("timestamp", System.currentTimeMillis());
+
+            okHttpManager.sendOneWayRpcCommand(
+                    getTbUrl(),
+                    GATEWAY_DEVICE_ID,
+                    JWT_TOKEN,
+                    "setValue",
+                    params,
+                    new OkHttpManager.HttpCallback() {
+                        @Override
+                        public void onSuccess(String response) {
+                            Log.d(TAG, "HTTP控制命令发送成功: " + deviceId + " -> " + state);
+                            if (getActivity() != null) {
+                                getActivity().runOnUiThread(() -> {
+                                    if (mainActivity != null) {
+                                       //mainActivity.showToast(deviceId + " " + (state ? "开启" : "关闭"));
+                                    }
+                                });
+                            }
+                        }
+
+                        @Override
+                        public void onError(String errorMessage) {
+                            Log.e(TAG, "HTTP控制命令发送失败: " + deviceId + ", 错误: " + errorMessage);
+                            if (getActivity() != null) {
+                                getActivity().runOnUiThread(() -> {
+                                    // 恢复开关到之前的状态（因为控制失败）
+                                    switchView.setOnCheckedChangeListener(null);
+                                    switchView.setChecked(!state); // 恢复到之前的状态
+                                    setupSwitchListener(switchView, deviceId);
+
+                                    if (mainActivity != null) {
+                                        //mainActivity.showToast("控制失败: " + errorMessage);
+                                    }
+                                });
+                            }
+                        }
+                    });
+
+            Log.d(TAG, "发送HTTP控制命令: " + deviceId + " -> " + state);
+
+        } catch (JSONException e) {
+            Log.e(TAG, "构建控制命令JSON错误: " + e.getMessage());
+        }
+    }
+
+    /**
+     * 获取新的JWT Token
+     */
+    private void getNewToken(String username, String password) {
+        okHttpManager.getJwtToken(
+                getTbUrl(),
+                username,
+                password,
+                new OkHttpManager.HttpCallback() {
+                    @Override
+                    public void onSuccess(String token) {
+                        Log.d(TAG, "获取Token成功");
+                        if (isAdded() && getActivity() != null) {
+                            getActivity().runOnUiThread(() ->
+                                    Toast.makeText(getContext(), "Token获取成功", Toast.LENGTH_SHORT).show()
+                            );
+                        }
+                        JWT_TOKEN = token; // 更新Token
+                        // 可以保存到SharedPreferences
+                    }
+
+                    @Override
+                    public void onError(String errorMessage) {
+                        Log.e(TAG, "获取Token失败: " + errorMessage);
+                        if (isAdded() && getActivity() != null) {
+                            getActivity().runOnUiThread(() -> {
+                                String advice;
+                                if (errorMessage.contains("401") || errorMessage.contains("Unauthorized")) {
+                                    advice = "\n\n原因：账号或密码错误。\n请在「信息配置」里核对 ThingsBoard 账号密码。";
+                                } else if (errorMessage.contains("404")) {
+                                    advice = "\n\n原因：接口路径错误(404)。\n请确认服务器端口是否为 8080。";
+                                } else if (errorMessage.contains("网络") || errorMessage.contains("timeout") || errorMessage.contains("connect")) {
+                                    advice = "\n\n原因：网络连接失败。\n请确认手机与服务器在同一WiFi，且服务器已开机。";
+                                } else {
+                                    advice = "";
+                                }
+                                showErrorDialog("Token 获取失败",
+                                        "错误信息：" + errorMessage + advice +
+                                        "\n\n服务器地址：http://" + MsgData.cloudIp + ":" + MsgData.tbHttpPort +
+                                        "\n账号：" + MsgData.tbUserName);
+                            });
+                        }
+                    }
+                });
+    }
+
+    /**
+     * 批量控制设备
+     */
+    private void controlAllDevices(boolean turnOn) {
+        // 批量发送所有设备的控制命令
+        String[] lightDevices = {"deng_4"};
+
+
+        // 控制所有灯光
+        for (String device : lightDevices) {
+            sendBatchControlCommand(device, turnOn);
+        }
+
+
+
+        // 更新UI状态
+        updateAllSwitchesState(turnOn);
+
+        Log.d(TAG, "批量控制设备: " + (turnOn ? "全部开启" : "全部关闭"));
+    }
+
+    /**
+     * 批量控制命令（不处理UI状态恢复）
+     */
+    private void sendBatchControlCommand(String deviceId, boolean state) {
+        if (!isTokenReady()) {
+            return;
+        }
+        try {
+            JSONObject params = new JSONObject();
+            params.put("tag", deviceId);
+            params.put("value", state);
+            //params.put("timestamp", System.currentTimeMillis());
+
+            okHttpManager.sendOneWayRpcCommand(
+                    getTbUrl(),
+                    GATEWAY_DEVICE_ID,
+                    JWT_TOKEN,
+                    "setValue",
+                    params,
+                    new OkHttpManager.HttpCallback() {
+                        @Override
+                        public void onSuccess(String response) {
+                            Log.d(TAG, "批量控制命令发送成功: " + deviceId + " -> " + state);
+                        }
+
+                        @Override
+                        public void onError(String errorMessage) {
+                            Log.e(TAG, "批量控制命令发送失败: " + deviceId + ", 错误: " + errorMessage);
+                        }
+                    });
+
+        } catch (JSONException e) {
+            Log.e(TAG, "构建批量控制命令JSON错误: " + e.getMessage());
+        }
+    }
+
+    /**
+     * 更新所有开关状态（不触发RPC调用）
+     */
+    private void updateAllSwitchesState(boolean state) {
+        if (getActivity() != null) {
+            getActivity().runOnUiThread(() -> {
+                // 移除所有监听器
+                removeAllSwitchListeners();
+
+                // 设置所有开关状态
+                light1Switch.setChecked(state);
+                light2Switch.setChecked(state);
+                light3Switch.setChecked(state);
+
+
+                // 重新设置监听器
+                setupAllSwitchListeners();
+            });
+        }
+    }
+
+    /**
+     * 移除所有开关监听器
+     */
+    private void removeAllSwitchListeners() {
+        light1Switch.setOnCheckedChangeListener(null);
+        light2Switch.setOnCheckedChangeListener(null);
+        light3Switch.setOnCheckedChangeListener(null);
+
+    }
+
+    /**
+     * 设置所有开关监听器
+     */
+    private void setupAllSwitchListeners() {
+        setupSwitchListener(light1Switch, "deng_1");
+        setupSwitchListener(light2Switch, "deng_2");
+        setupSwitchListener(light3Switch, "deng_3");
+
+    }
+
+    /**
+     * 处理MQTT消息 - 保留此功能用于接收设备状态更新
+     */
+    public void handleMqttMessage(String topic, String message) {
+        //Log.d(TAG, "处理设备控制消息: " + topic);
+        Log.d(TAG,"设备信息"+message);
+        //设备信息{"deng_1":"true","deng_2":"true","deng_3":"true","shan_1":"true","shan_2":"true","shan_3":"true"}
+        // 这里可以处理设备状态的反馈消息
+        // 例如：当设备状态改变时，更新开关状态
+        try {
+            JSONObject json = new JSONObject(message);
+            get_device_json(json);
+        } catch (JSONException e) {
+            Log.e(TAG, "解析设备状态消息错误: " + e.getMessage());
+        }
+    }
+
+    //当你需要表示 “一个未知类型的对象” 时，永远用 Object，而不是 Objects
+    private void get_device_json(JSONObject data) throws JSONException {
+        Iterator<String> keys = data.keys();
+        while(keys.hasNext()){
+            String deviceId = keys.next();
+            Object value = data.get(deviceId);
+            boolean state = false;
+            if(value instanceof Boolean){
+                state = (Boolean)value;
+            }else if(value instanceof String){
+                String strValue = (String) value;
+                state = "true".equalsIgnoreCase(strValue) || "1".equals(strValue);
+            }else if (value instanceof Number) {
+                state = ((Number) value).intValue() == 1;
+            }
+            Log.d(TAG, "设备 " + deviceId + " 状态: " + state);
+            updateDeviceStatus(deviceId,state);
+        }
+
+    }
+    /**
+     * 更新设备状态 - 保留此功能用于MQTT消息更新UI
+     */
+    private void updateDeviceStatus(String deviceId, boolean state) {
+        if (getActivity() != null) {
+            getActivity().runOnUiThread(() -> {
+                SwitchMaterial targetSwitch = getSwitchByDeviceId(deviceId);
+                if (targetSwitch != null) {
+                    // 移除监听器避免循环触发
+                    targetSwitch.setOnCheckedChangeListener(null);
+                    targetSwitch.setChecked(state);
+                    // 重新设置监听器
+                    setupSwitchListener(targetSwitch, deviceId);
+
+                    Log.d(TAG, "更新设备状态: " + deviceId + " -> " + state);
+                }
+            });
+        }
+    }
+
+    /**
+     * 根据设备ID获取对应的Switch
+     */
+    private SwitchMaterial getSwitchByDeviceId(String deviceId) {
+        switch (deviceId) {
+            case "deng_1":
+                return light1Switch;
+            case "deng_2":
+                return light2Switch;
+            case "deng_3":
+                return light3Switch;
+
+            default:
+                return null;
+        }
+    }
+}

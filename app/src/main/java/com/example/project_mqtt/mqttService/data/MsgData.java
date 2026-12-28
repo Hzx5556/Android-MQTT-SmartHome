@@ -1,1 +1,34 @@
-cGFja2FnZSBjb20uZXhhbXBsZS5wcm9qZWN0X21xdHQubXF0dFNlcnZpY2UuZGF0YTsKCgppbXBvcnQgY29tLmV4YW1wbGUucHJvamVjdF9tcXR0Lm1xdHRTZXJ2aWNlLk1xdHRTZXJ2aWNlOwpwdWJsaWMgY2xhc3MgTXNnRGF0YSB7CiAgICAvL+mTvuaOpU1RVFTnmoTmnI3liqHlt6XlhbcKICAgIHB1YmxpYyBzdGF0aWMgTXF0dFNlcnZpY2Ugc2VydmljZTsKCiAgICAvL+S9oOS7rOeahOeahE1RVFTlnLDlnYAKICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIGNsb3VkSXAgPSAiWU9VUl9TRVJWRVJfSVAiOwogICAgLy/kvaDku6znmoRNUVRU56uv5Y+jCiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyBjbG91ZFBvcnQgPSAiMTg4MyI7CgogICAgLy/pk77mjqXliLDkupHnq6/nmoTotKblj7flr4bnoIHvvIhNUVRU6L+e5o6l5Y+C5pWw77yJCiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyBjbG91ZFVzZXJOYW1lID0gIllPVVJfTVFUVF9VU0VSTkFNRSI7CiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyBjbG91ZFBhc3MgPSAiWU9VUl9NUVRUX1BBU1NXT1JEIjsKICAgIC8vVGhpbmdzQm9hcmQgSFRUUCBSUEMg5o6n5Yi255So55qE6LSm5Y+35a+G56CB77yI5ZyoIk1RVFTphY3nva4i5by556qX6YeM5aGr5YaZ77yJCiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyB0YlVzZXJOYW1lID0gIllPVVJfVEhJTkdTQk9BUkRfRU1BSUwiOwogICAgcHVibGljIHN0YXRpYyBTdHJpbmcgdGJQYXNzID0gIllPVVJfVEhJTkdTQk9BUkRfUEFTU1dPUkQiOwogICAgLy9UaGluZ3NCb2FyZCBIVFRQIOacjeWKoeerr+WPowogICAgcHVibGljIHN0YXRpYyBTdHJpbmcgdGJIdHRwUG9ydCA9ICI4MDgwIjsKICAgIC8v5LqR56uv6K+G5YirSUQKICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIGNsaWVudElkID0gImFuZHJvaWRfMDEiOwoKICAgIC8v5LqR56uv6aG555uu5ZCNCiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyBwcmplY3ROYW1lID0gImhiZGVtbyI7CgogICAgLy/orqLpmIXkuLvpopgKICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIHQxID0gInYxL2RldmljZXMvbWUvYXR0cmlidXRlcyI7CiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyB0MiA9ICIvIiArIE1zZ0RhdGEucHJqZWN0TmFtZSArICIvIiArIE1zZ0RhdGEuY2xpZW50SWQgKyAiL3Byb3BlcnRpZXMvd3JpdGUiOwogICAgLy/lj5HpgIHkuLvpopgKICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIHMxID0gIi8iICsgTXNnRGF0YS5wcmplY3ROYW1lICsgIi8iICsgTXNnRGF0YS5jbGllbnRJZCArICIvcHJvcGVydGllcy9yZXBvcnQiOwoKfQo=
+package com.example.project_mqtt.mqttService.data;
+
+
+import com.example.project_mqtt.mqttService.MqttService;
+public class MsgData {
+    //链接MQTT的服务工具
+    public static MqttService service;
+
+    //你们的的MQTT地址
+    public static String cloudIp = "YOUR_SERVER_IP";
+    //你们的MQTT端口
+    public static String cloudPort = "1883";
+
+    //链接到云端的账号密码（MQTT连接参数）
+    public static String cloudUserName = "YOUR_MQTT_USERNAME";
+    public static String cloudPass = "YOUR_MQTT_PASSWORD";
+    //ThingsBoard HTTP RPC 控制用的账号密码（在"MQTT配置"弹窗里填写）
+    public static String tbUserName = "YOUR_THINGSBOARD_EMAIL";
+    public static String tbPass = "YOUR_THINGSBOARD_PASSWORD";
+    //ThingsBoard HTTP 服务端口
+    public static String tbHttpPort = "8080";
+    //云端识别ID
+    public static String clientId = "android_01";
+
+    //云端项目名
+    public static String prjectName = "hbdemo";
+
+    //订阅主题
+    public static String t1 = "v1/devices/me/attributes";
+    public static String t2 = "/" + MsgData.prjectName + "/" + MsgData.clientId + "/properties/write";
+    //发送主题
+    public static String s1 = "/" + MsgData.prjectName + "/" + MsgData.clientId + "/properties/report";
+
+}

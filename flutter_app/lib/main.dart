@@ -1,1 +1,136 @@
-aW1wb3J0ICdwYWNrYWdlOmZsdXR0ZXIvbWF0ZXJpYWwuZGFydCc7CmltcG9ydCAncGFja2FnZTptcXR0X2NsaWVudC9tcXR0X2NsaWVudC5kYXJ0JzsKaW1wb3J0ICdwYWNrYWdlOm1xdHRfY2xpZW50L21xdHRfc2VydmVyX2NsaWVudC5kYXJ0JzsKdm9pZCBtYWluKCkgewogIHJ1bkFwcChjb25zdCBNeUFwcCgpKTsKfQoKY2xhc3MgTXlBcHAgZXh0ZW5kcyBTdGF0ZWxlc3NXaWRnZXQgewogIGNvbnN0IE15QXBwKHtzdXBlci5rZXl9KTsKCiAgQG92ZXJyaWRlCiAgV2lkZ2V0IGJ1aWxkKEJ1aWxkQ29udGV4dCBjb250ZXh0KSB7CiAgICByZXR1cm4gTWF0ZXJpYWxBcHAoCiAgICAgIHRpdGxlOiAnTVFUVCBEZW1vJywKICAgICAgdGhlbWU6IFRoZW1lRGF0YShwcmltYXJ5U3dhdGNoOiBDb2xvcnMuYmx1ZSksCiAgICAgIGhvbWU6IGNvbnN0IE1xdHREZW1vUGFnZSgpLAogICAgKTsKICB9Cn0KCmNsYXNzIE1xdHREZW1vUGFnZSBleHRlbmRzIFN0YXRlZnVsV2lkZ2V0IHsKICBjb25zdCBNcXR0RGVtb1BhZ2Uoe3N1cGVyLmtleX0pOwoKICBAb3ZlcnJpZGUKICBTdGF0ZTxNcXR0RGVtb1BhZ2U+IGNyZWF0ZVN0YXRlKCkgPT4gX01xdHREZW1vUGFnZVN0YXRlKCk7Cn0KCmNsYXNzIF9NcXR0RGVtb1BhZ2VTdGF0ZSBleHRlbmRzIFN0YXRlPE1xdHREZW1vUGFnZT4gewogIGZpbmFsIF9ob3N0Q29udHJvbGxlciA9IFRleHRFZGl0aW5nQ29udHJvbGxlcih0ZXh0OiAndGVzdC5tb3NxdWl0dG8ub3JnJyk7CiAgZmluYWwgX3BvcnRDb250cm9sbGVyID0gVGV4dEVkaXRpbmdDb250cm9sbGVyKHRleHQ6ICcxODgzJyk7CiAgZmluYWwgX3RvcGljQ29udHJvbGxlciA9IFRleHRFZGl0aW5nQ29udHJvbGxlcih0ZXh0OiAndGVzdC90b3BpYycpOwogIGZpbmFsIF9tZXNzYWdlQ29udHJvbGxlciA9IFRleHRFZGl0aW5nQ29udHJvbGxlcih0ZXh0OiAnaGVsbG8nKTsKCiAgTXF0dFNlcnZlckNsaWVudD8gX2NsaWVudDsKICBMaXN0PFN0cmluZz4gX2xvZ3MgPSBbXTsKCiAgdm9pZCBfbG9nKFN0cmluZyBzKSB7CiAgICBzZXRTdGF0ZSgoKSA9PiBfbG9ncy5pbnNlcnQoMCwgJyR7RGF0ZVRpbWUubm93KCl9OiAkcycpKTsKICB9CgogIEZ1dHVyZTx2b2lkPiBfY29ubmVjdCgpIGFzeW5jIHsKICAgIGZpbmFsIGhvc3QgPSBfaG9zdENvbnRyb2xsZXIudGV4dDsKICAgIGZpbmFsIHBvcnQgPSBpbnQudHJ5UGFyc2UoX3BvcnRDb250cm9sbGVyLnRleHQpID8/IDE4ODM7CiAgICBmaW5hbCBjbGllbnQgPSBNcXR0U2VydmVyQ2xpZW50KGhvc3QsICdmbHV0dGVyX2NsaWVudF8ke0RhdGVUaW1lLm5vdygpLm1pbGxpc2Vjb25kc1NpbmNlRXBvY2h9Jyk7CiAgICBjbGllbnQucG9ydCA9IHBvcnQ7CiAgICBjbGllbnQubG9nZ2luZyhvbjogZmFsc2UpOwogICAgY2xpZW50Lm9uQ29ubmVjdGVkID0gKCkgPT4gX2xvZygnQ29ubmVjdGVkJyk7CiAgICBjbGllbnQub25EaXNjb25uZWN0ZWQgPSAoKSA9PiBfbG9nKCdEaXNjb25uZWN0ZWQnKTsKICAgIGNsaWVudC5vblN1YnNjcmliZWQgPSAodG9waWMpID0+IF9sb2coJ1N1YnNjcmliZWQ6ICR0b3BpYycpOwogICAgY2xpZW50Lm9uVW5zdWJzY3JpYmVkID0gKHRvcGljKSA9PiBfbG9nKCdVbnN1YnNjcmliZWQ6ICR0b3BpYycpOwoKICAgIHRyeSB7CiAgICAgIF9sb2coJ0Nvbm5lY3RpbmcgdG8gJGhvc3Q6JHBvcnQgLi4uJyk7CiAgICAgIGZpbmFsIGNvbm5NZXNzID0gTXF0dENvbm5lY3RNZXNzYWdlKCkud2l0aENsaWVudElkZW50aWZpZXIoY2xpZW50LmNsaWVudElkZW50aWZpZXIpLnN0YXJ0Q2xlYW4oKTsKICAgICAgY2xpZW50LmNvbm5lY3Rpb25NZXNzYWdlID0gY29ubk1lc3M7CiAgICAgIGF3YWl0IGNsaWVudC5jb25uZWN0KCk7CiAgICAgIHNldFN0YXRlKCgpID0+IF9jbGllbnQgPSBjbGllbnQpOwogICAgICBjbGllbnQudXBkYXRlcz8ubGlzdGVuKChMaXN0PE1xdHRSZWNlaXZlZE1lc3NhZ2U8TXF0dE1lc3NhZ2U+PiBjKSB7CiAgICAgICAgZmluYWwgTXF0dFB1Ymxpc2hNZXNzYWdlIHJlY01lc3MgPSBjWzBdLnBheWxvYWQgYXMgTXF0dFB1Ymxpc2hNZXNzYWdlOwogICAgICAgIGZpbmFsIHBheWxvYWQgPSBNcXR0UHVibGlzaFBheWxvYWQuYnl0ZXNUb1N0cmluZ0FzU3RyaW5nKHJlY01lc3MucGF5bG9hZC5tZXNzYWdlKTsKICAgICAgICBfbG9nKCdSZWNlaXZlZDogJHtjWzBdLnRvcGljfSAtPiAkcGF5bG9hZCcpOwogICAgICB9KTsKICAgIH0gY2F0Y2ggKGUpIHsKICAgICAgX2xvZygnQ29ubmVjdGlvbiBmYWlsZWQ6ICRlJyk7CiAgICAgIGNsaWVudC5kaXNjb25uZWN0KCk7CiAgICB9CiAgfQoKICB2b2lkIF9kaXNjb25uZWN0KCkgewogICAgX2NsaWVudD8uZGlzY29ubmVjdCgpOwogICAgc2V0U3RhdGUoKCkgPT4gX2NsaWVudCA9IG51bGwpOwogIH0KCiAgdm9pZCBfc3Vic2NyaWJlKCkgewogICAgZmluYWwgdG9waWMgPSBfdG9waWNDb250cm9sbGVyLnRleHQ7CiAgICBfY2xpZW50Py5zdWJzY3JpYmUodG9waWMsIE1xdHRRb3MuYXRNb3N0T25jZSk7CiAgICBfbG9nKCdTdWJzY3JpYmUgcmVxdWVzdGVkOiAkdG9waWMnKTsKICB9CgogIHZvaWQgX3B1Ymxpc2goKSB7CiAgICBmaW5hbCBtc2cgPSBfbWVzc2FnZUNvbnRyb2xsZXIudGV4dDsKICAgIGZpbmFsIHRvcGljID0gX3RvcGljQ29udHJvbGxlci50ZXh0OwogICAgZmluYWwgYnVpbGRlciA9IE1xdHRDbGllbnRQYXlsb2FkQnVpbGRlcigpOwogICAgYnVpbGRlci5hZGRTdHJpbmcobXNnKTsKICAgIF9jbGllbnQ/LnB1Ymxpc2hNZXNzYWdlKHRvcGljLCBNcXR0UW9zLmF0TW9zdE9uY2UsIGJ1aWxkZXIucGF5bG9hZCEpOwogICAgX2xvZygnUHVibGlzaGVkIHRvICR0b3BpYzogJG1zZycpOwogIH0KCiAgQG92ZXJyaWRlCiAgdm9pZCBkaXNwb3NlKCkgewogICAgX2hvc3RDb250cm9sbGVyLmRpc3Bvc2UoKTsKICAgIF9wb3J0Q29udHJvbGxlci5kaXNwb3NlKCk7CiAgICBfdG9waWNDb250cm9sbGVyLmRpc3Bvc2UoKTsKICAgIF9tZXNzYWdlQ29udHJvbGxlci5kaXNwb3NlKCk7CiAgICBfY2xpZW50Py5kaXNjb25uZWN0KCk7CiAgICBzdXBlci5kaXNwb3NlKCk7CiAgfQoKICBAb3ZlcnJpZGUKICBXaWRnZXQgYnVpbGQoQnVpbGRDb250ZXh0IGNvbnRleHQpIHsKICAgIGZpbmFsIGNvbm5lY3RlZCA9IF9jbGllbnQgIT0gbnVsbCAmJiBfY2xpZW50IS5jb25uZWN0aW9uU3RhdHVzPy5zdGF0ZSA9PSBNcXR0Q29ubmVjdGlvblN0YXRlLmNvbm5lY3RlZDsKICAgIHJldHVybiBTY2FmZm9sZCgKICAgICAgYXBwQmFyOiBBcHBCYXIodGl0bGU6IGNvbnN0IFRleHQoJ01RVFQgRGVtbycpKSwKICAgICAgYm9keTogUGFkZGluZygKICAgICAgICBwYWRkaW5nOiBjb25zdCBFZGdlSW5zZXRzLmFsbCgxMi4wKSwKICAgICAgICBjaGlsZDogQ29sdW1uKAogICAgICAgICAgY2hpbGRyZW46IFsKICAgICAgICAgICAgUm93KGNoaWxkcmVuOiBbCiAgICAgICAgICAgICAgRXhwYW5kZWQoY2hpbGQ6IFRleHRGaWVsZChjb250cm9sbGVyOiBfaG9zdENvbnRyb2xsZXIsIGRlY29yYXRpb246IGNvbnN0IElucHV0RGVjb3JhdGlvbihsYWJlbFRleHQ6ICdIb3N0JykpKSwKICAgICAgICAgICAgICBjb25zdCBTaXplZEJveCh3aWR0aDogOCksCiAgICAgICAgICAgICAgU2l6ZWRCb3god2lkdGg6IDgwLCBjaGlsZDogVGV4dEZpZWxkKGNvbnRyb2xsZXI6IF9wb3J0Q29udHJvbGxlciwgZGVjb3JhdGlvbjogY29uc3QgSW5wdXREZWNvcmF0aW9uKGxhYmVsVGV4dDogJ1BvcnQnKSkpLAogICAgICAgICAgICBdKSwKICAgICAgICAgICAgVGV4dEZpZWxkKGNvbnRyb2xsZXI6IF90b3BpY0NvbnRyb2xsZXIsIGRlY29yYXRpb246IGNvbnN0IElucHV0RGVjb3JhdGlvbihsYWJlbFRleHQ6ICdUb3BpYycpKSwKICAgICAgICAgICAgUm93KGNoaWxkcmVuOiBbCiAgICAgICAgICAgICAgRXhwYW5kZWQoY2hpbGQ6IFRleHRGaWVsZChjb250cm9sbGVyOiBfbWVzc2FnZUNvbnRyb2xsZXIsIGRlY29yYXRpb246IGNvbnN0IElucHV0RGVjb3JhdGlvbihsYWJlbFRleHQ6ICdNZXNzYWdlJykpKSwKICAgICAgICAgICAgICBjb25zdCBTaXplZEJveCh3aWR0aDogOCksCiAgICAgICAgICAgICAgRWxldmF0ZWRCdXR0b24ob25QcmVzc2VkOiBjb25uZWN0ZWQgPyBfcHVibGlzaCA6IG51bGwsIGNoaWxkOiBjb25zdCBUZXh0KCdQdWJsaXNoJykpLAogICAgICAgICAgICBdKSwKICAgICAgICAgICAgY29uc3QgU2l6ZWRCb3goaGVpZ2h0OiA4KSwKICAgICAgICAgICAgUm93KGNoaWxkcmVuOiBbCiAgICAgICAgICAgICAgRWxldmF0ZWRCdXR0b24ob25QcmVzc2VkOiBjb25uZWN0ZWQgPyBudWxsIDogX2Nvbm5lY3QsIGNoaWxkOiBjb25zdCBUZXh0KCdDb25uZWN0JykpLAogICAgICAgICAgICAgIGNvbnN0IFNpemVkQm94KHdpZHRoOiA4KSwKICAgICAgICAgICAgICBFbGV2YXRlZEJ1dHRvbihvblByZXNzZWQ6IGNvbm5lY3RlZCA/IF9kaXNjb25uZWN0IDogbnVsbCwgY2hpbGQ6IGNvbnN0IFRleHQoJ0Rpc2Nvbm5lY3QnKSksCiAgICAgICAgICAgICAgY29uc3QgU2l6ZWRCb3god2lkdGg6IDgpLAogICAgICAgICAgICAgIEVsZXZhdGVkQnV0dG9uKG9uUHJlc3NlZDogY29ubmVjdGVkID8gX3N1YnNjcmliZSA6IG51bGwsIGNoaWxkOiBjb25zdCBUZXh0KCdTdWJzY3JpYmUnKSksCiAgICAgICAgICAgIF0pLAogICAgICAgICAgICBjb25zdCBTaXplZEJveChoZWlnaHQ6IDEyKSwKICAgICAgICAgICAgY29uc3QgVGV4dCgnTG9ncycsIHN0eWxlOiBUZXh0U3R5bGUoZm9udFdlaWdodDogRm9udFdlaWdodC5ib2xkKSksCiAgICAgICAgICAgIGNvbnN0IFNpemVkQm94KGhlaWdodDogOCksCiAgICAgICAgICAgIEV4cGFuZGVkKGNoaWxkOiBDb250YWluZXIoY29sb3I6IENvbG9ycy5ibGFjazEyLCBjaGlsZDogTGlzdFZpZXcuYnVpbGRlcihpdGVtQ291bnQ6IF9sb2dzLmxlbmd0aCwgcmV2ZXJzZTogZmFsc2UsIGl0ZW1CdWlsZGVyOiAoXywgaSkgPT4gUGFkZGluZyhwYWRkaW5nOiBjb25zdCBFZGdlSW5zZXRzLmFsbCg2LjApLCBjaGlsZDogVGV4dChfbG9nc1tpXSkpKSkpLAogICAgICAgICAgXSwKICAgICAgICApLAogICAgICApLAogICAgKTsKICB9Cn0K
+import 'package:flutter/material.dart';
+import 'package:mqtt_client/mqtt_client.dart';
+import 'package:mqtt_client/mqtt_server_client.dart';
+void main() {
+  runApp(const MyApp());
+}
+
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'MQTT Demo',
+      theme: ThemeData(primarySwatch: Colors.blue),
+      home: const MqttDemoPage(),
+    );
+  }
+}
+
+class MqttDemoPage extends StatefulWidget {
+  const MqttDemoPage({super.key});
+
+  @override
+  State<MqttDemoPage> createState() => _MqttDemoPageState();
+}
+
+class _MqttDemoPageState extends State<MqttDemoPage> {
+  final _hostController = TextEditingController(text: 'test.mosquitto.org');
+  final _portController = TextEditingController(text: '1883');
+  final _topicController = TextEditingController(text: 'test/topic');
+  final _messageController = TextEditingController(text: 'hello');
+
+  MqttServerClient? _client;
+  List<String> _logs = [];
+
+  void _log(String s) {
+    setState(() => _logs.insert(0, '${DateTime.now()}: $s'));
+  }
+
+  Future<void> _connect() async {
+    final host = _hostController.text;
+    final port = int.tryParse(_portController.text) ?? 1883;
+    final client = MqttServerClient(host, 'flutter_client_${DateTime.now().millisecondsSinceEpoch}');
+    client.port = port;
+    client.logging(on: false);
+    client.onConnected = () => _log('Connected');
+    client.onDisconnected = () => _log('Disconnected');
+    client.onSubscribed = (topic) => _log('Subscribed: $topic');
+    client.onUnsubscribed = (topic) => _log('Unsubscribed: $topic');
+
+    try {
+      _log('Connecting to $host:$port ...');
+      final connMess = MqttConnectMessage().withClientIdentifier(client.clientIdentifier).startClean();
+      client.connectionMessage = connMess;
+      await client.connect();
+      setState(() => _client = client);
+      client.updates?.listen((List<MqttReceivedMessage<MqttMessage>> c) {
+        final MqttPublishMessage recMess = c[0].payload as MqttPublishMessage;
+        final payload = MqttPublishPayload.bytesToStringAsString(recMess.payload.message);
+        _log('Received: ${c[0].topic} -> $payload');
+      });
+    } catch (e) {
+      _log('Connection failed: $e');
+      client.disconnect();
+    }
+  }
+
+  void _disconnect() {
+    _client?.disconnect();
+    setState(() => _client = null);
+  }
+
+  void _subscribe() {
+    final topic = _topicController.text;
+    _client?.subscribe(topic, MqttQos.atMostOnce);
+    _log('Subscribe requested: $topic');
+  }
+
+  void _publish() {
+    final msg = _messageController.text;
+    final topic = _topicController.text;
+    final builder = MqttClientPayloadBuilder();
+    builder.addString(msg);
+    _client?.publishMessage(topic, MqttQos.atMostOnce, builder.payload!);
+    _log('Published to $topic: $msg');
+  }
+
+  @override
+  void dispose() {
+    _hostController.dispose();
+    _portController.dispose();
+    _topicController.dispose();
+    _messageController.dispose();
+    _client?.disconnect();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final connected = _client != null && _client!.connectionStatus?.state == MqttConnectionState.connected;
+    return Scaffold(
+      appBar: AppBar(title: const Text('MQTT Demo')),
+      body: Padding(
+        padding: const EdgeInsets.all(12.0),
+        child: Column(
+          children: [
+            Row(children: [
+              Expanded(child: TextField(controller: _hostController, decoration: const InputDecoration(labelText: 'Host'))),
+              const SizedBox(width: 8),
+              SizedBox(width: 80, child: TextField(controller: _portController, decoration: const InputDecoration(labelText: 'Port'))),
+            ]),
+            TextField(controller: _topicController, decoration: const InputDecoration(labelText: 'Topic')),
+            Row(children: [
+              Expanded(child: TextField(controller: _messageController, decoration: const InputDecoration(labelText: 'Message'))),
+              const SizedBox(width: 8),
+              ElevatedButton(onPressed: connected ? _publish : null, child: const Text('Publish')),
+            ]),
+            const SizedBox(height: 8),
+            Row(children: [
+              ElevatedButton(onPressed: connected ? null : _connect, child: const Text('Connect')),
+              const SizedBox(width: 8),
+              ElevatedButton(onPressed: connected ? _disconnect : null, child: const Text('Disconnect')),
+              const SizedBox(width: 8),
+              ElevatedButton(onPressed: connected ? _subscribe : null, child: const Text('Subscribe')),
+            ]),
+            const SizedBox(height: 12),
+            const Text('Logs', style: TextStyle(fontWeight: FontWeight.bold)),
+            const SizedBox(height: 8),
+            Expanded(child: Container(color: Colors.black12, child: ListView.builder(itemCount: _logs.length, reverse: false, itemBuilder: (_, i) => Padding(padding: const EdgeInsets.all(6.0), child: Text(_logs[i]))))),
+          ],
+        ),
+      ),
+    );
+  }
+}

@@ -1,1 +1,5 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4NCjxzZWxlY3RvciB4bWxuczphbmRyb2lkPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzL2FuZHJvaWQiPg0KICAgIDxpdGVtIGFuZHJvaWQ6Y29sb3I9IiMxOTc2RDIiIGFuZHJvaWQ6c3RhdGVfY2hlY2tlZD0idHJ1ZSIgLz4NCiAgICA8aXRlbSBhbmRyb2lkOmNvbG9yPSIjNzU3NTc1IiBhbmRyb2lkOnN0YXRlX2NoZWNrZWQ9ImZhbHNlIiAvPg0KPC9zZWxlY3Rvcj4=
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="#1976D2" android:state_checked="true" />
+    <item android:color="#757575" android:state_checked="false" />
+</selector>

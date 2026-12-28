@@ -1,1 +1,214 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4NCjxTY3JvbGxWaWV3IHhtbG5zOmFuZHJvaWQ9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL2Fway9yZXMvYW5kcm9pZCINCiAgICB4bWxuczphcHA9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL2Fway9yZXMtYXV0byINCiAgICBhbmRyb2lkOmxheW91dF93aWR0aD0ibWF0Y2hfcGFyZW50Ig0KICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0ibWF0Y2hfcGFyZW50Ig0KICAgIGFuZHJvaWQ6cGFkZGluZz0iMTZkcCINCiAgICBhbmRyb2lkOmJhY2tncm91bmQ9IiNFM0YyRkQiPg0KDQogICAgPExpbmVhckxheW91dA0KICAgICAgICBhbmRyb2lkOmxheW91dF93aWR0aD0ibWF0Y2hfcGFyZW50Ig0KICAgICAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9IndyYXBfY29udGVudCINCiAgICAgICAgYW5kcm9pZDpvcmllbnRhdGlvbj0idmVydGljYWwiPg0KDQogICAgICAgIDwhLS0g54Gv5YWJ5o6n5Yi25Yy65Z+fIC0tPg0KICAgICAgICA8Y29tLmdvb2dsZS5hbmRyb2lkLm1hdGVyaWFsLmNhcmQuTWF0ZXJpYWxDYXJkVmlldw0KICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9Im1hdGNoX3BhcmVudCINCiAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0id3JhcF9jb250ZW50Ig0KICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfbWFyZ2luQm90dG9tPSIxNmRwIg0KICAgICAgICAgICAgYXBwOmNhcmRDb3JuZXJSYWRpdXM9IjEyZHAiDQogICAgICAgICAgICBhcHA6Y2FyZEVsZXZhdGlvbj0iNGRwIg0KICAgICAgICAgICAgYXBwOmNhcmRCYWNrZ3JvdW5kQ29sb3I9IiNCQkRFRkIiPg0KDQogICAgICAgICAgICA8TGluZWFyTGF5b3V0DQogICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9Im1hdGNoX3BhcmVudCINCiAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9IndyYXBfY29udGVudCINCiAgICAgICAgICAgICAgICBhbmRyb2lkOm9yaWVudGF0aW9uPSJ2ZXJ0aWNhbCINCiAgICAgICAgICAgICAgICBhbmRyb2lkOnBhZGRpbmc9IjE2ZHAiPg0KDQogICAgICAgICAgICAgICAgPFRleHRWaWV3DQogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSJtYXRjaF9wYXJlbnQiDQogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0id3JhcF9jb250ZW50Ig0KICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOnRleHQ9IueBr+WFieaOp+WItiINCiAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDp0ZXh0U2l6ZT0iMjBzcCINCiAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDp0ZXh0Q29sb3I9IiMxOTc2RDIiDQogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6dGV4dFN0eWxlPSJib2xkIg0KICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmdyYXZpdHk9ImNlbnRlciIgLz4NCg0KICAgICAgICAgICAgICAgIDxMaW5lYXJMYXlvdXQNCiAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9Im1hdGNoX3BhcmVudCINCiAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJ3cmFwX2NvbnRlbnQiDQogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6b3JpZW50YXRpb249Imhvcml6b250YWwiDQogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X21hcmdpblRvcD0iMTZkcCINCiAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDp3ZWlnaHRTdW09IjMiPg0KDQogICAgICAgICAgICAgICAgICAgIDwhLS0g54GvMSAtLT4NCiAgICAgICAgICAgICAgICAgICAgPExpbmVhckxheW91dA0KICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9IjBkcCINCiAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0id3JhcF9jb250ZW50Ig0KICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2VpZ2h0PSIxIg0KICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpvcmllbnRhdGlvbj0idmVydGljYWwiDQogICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmdyYXZpdHk9ImNlbnRlciINCiAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6cGFkZGluZz0iOGRwIj4NCg0KICAgICAgICAgICAgICAgICAgICAgICAgPFRleHRWaWV3DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9IndyYXBfY29udGVudCINCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9IndyYXBfY29udGVudCINCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOnRleHQ9IueBr18xIg0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6dGV4dFNpemU9IjMwc3AiDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDp0ZXh0Q29sb3I9IiM0MjQyNDIiIC8+DQoNCiAgICAgICAgICAgICAgICAgICAgICAgIDxjb20uZ29vZ2xlLmFuZHJvaWQubWF0ZXJpYWwuc3dpdGNobWF0ZXJpYWwuU3dpdGNoTWF0ZXJpYWwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL2xpZ2h0XzFfc3dpdGNoIg0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSJ3cmFwX2NvbnRlbnQiDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJ3cmFwX2NvbnRlbnQiDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfbWFyZ2luVG9wPSI4ZHAiDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpzY2FsZVg9IjEuNSINCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOnNjYWxlWT0iMS41Ii8+DQoNCiAgICAgICAgICAgICAgICAgICAgPC9MaW5lYXJMYXlvdXQ+DQoNCiAgICAgICAgICAgICAgICAgICAgPCEtLSDnga8yIC0tPg0KICAgICAgICAgICAgICAgICAgICA8TGluZWFyTGF5b3V0DQogICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF93aWR0aD0iMGRwIg0KICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJ3cmFwX2NvbnRlbnQiDQogICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF93ZWlnaHQ9IjEiDQogICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOm9yaWVudGF0aW9uPSJ2ZXJ0aWNhbCINCiAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6Z3Jhdml0eT0iY2VudGVyIg0KICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpwYWRkaW5nPSI4ZHAiPg0KDQogICAgICAgICAgICAgICAgICAgICAgICA8VGV4dFZpZXcNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF93aWR0aD0id3JhcF9jb250ZW50Ig0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0id3JhcF9jb250ZW50Ig0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6dGV4dD0i54GvXzIiDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDp0ZXh0U2l6ZT0iMzBzcCINCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOnRleHRDb2xvcj0iIzQyNDI0MiIgLz4NCg0KICAgICAgICAgICAgICAgICAgICAgICAgPGNvbS5nb29nbGUuYW5kcm9pZC5tYXRlcmlhbC5zd2l0Y2htYXRlcmlhbC5Td2l0Y2hNYXRlcmlhbA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvbGlnaHRfMl9zd2l0Y2giDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9IndyYXBfY29udGVudCINCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9IndyYXBfY29udGVudCINCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF9tYXJnaW5Ub3A9IjhkcCINCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOnNjYWxlWD0iMS41Ig0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6c2NhbGVZPSIxLjUiLz4NCg0KICAgICAgICAgICAgICAgICAgICA8L0xpbmVhckxheW91dD4NCg0KICAgICAgICAgICAgICAgICAgICA8IS0tIOeBrzMgLS0+DQogICAgICAgICAgICAgICAgICAgIDxMaW5lYXJMYXlvdXQNCiAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSIwZHAiDQogICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9IndyYXBfY29udGVudCINCiAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dlaWdodD0iMSINCiAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6b3JpZW50YXRpb249InZlcnRpY2FsIg0KICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpncmF2aXR5PSJjZW50ZXIiDQogICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOnBhZGRpbmc9IjhkcCI+DQoNCiAgICAgICAgICAgICAgICAgICAgICAgIDxUZXh0Vmlldw0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSJ3cmFwX2NvbnRlbnQiDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJ3cmFwX2NvbnRlbnQiDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDp0ZXh0PSLnga9fMyINCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOnRleHRTaXplPSIzMHNwIg0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6dGV4dENvbG9yPSIjNDI0MjQyIiAvPg0KDQogICAgICAgICAgICAgICAgICAgICAgICA8Y29tLmdvb2dsZS5hbmRyb2lkLm1hdGVyaWFsLnN3aXRjaG1hdGVyaWFsLlN3aXRjaE1hdGVyaWFsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9saWdodF8zX3N3aXRjaCINCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF93aWR0aD0id3JhcF9jb250ZW50Ig0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0id3JhcF9jb250ZW50Ig0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X21hcmdpblRvcD0iOGRwIg0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6c2NhbGVYPSIxLjUiDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpzY2FsZVk9IjEuNSIvPg0KDQogICAgICAgICAgICAgICAgICAgIDwvTGluZWFyTGF5b3V0Pg0KDQogICAgICAgICAgICAgICAgPC9MaW5lYXJMYXlvdXQ+DQoNCiAgICAgICAgICAgIDwvTGluZWFyTGF5b3V0Pg0KDQogICAgICAgIDwvY29tLmdvb2dsZS5hbmRyb2lkLm1hdGVyaWFsLmNhcmQuTWF0ZXJpYWxDYXJkVmlldz4NCg0KDQoNCiAgICAgICAgPCEtLSDmibnph4/mjqfliLbmjInpkq4gLS0+DQogICAgICAgIDxMaW5lYXJMYXlvdXQNCiAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSJtYXRjaF9wYXJlbnQiDQogICAgICAgICAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9IndyYXBfY29udGVudCINCiAgICAgICAgICAgIGFuZHJvaWQ6b3JpZW50YXRpb249Imhvcml6b250YWwiDQogICAgICAgICAgICBhbmRyb2lkOndlaWdodFN1bT0iMiINCiAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X21hcmdpblRvcD0iOGRwIg0KICAgICAgICAgICAgYW5kcm9pZDpzY2FsZVk9IjEuMiINCiAgICAgICAgICAgIGFuZHJvaWQ6c2NhbGVYPSIxIj4NCg0KICAgICAgICAgICAgPGNvbS5nb29nbGUuYW5kcm9pZC5tYXRlcmlhbC5idXR0b24uTWF0ZXJpYWxCdXR0b24NCiAgICAgICAgICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL2J0bl9hbGxfb24iDQogICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9IjBkcCINCiAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9IndyYXBfY29udGVudCINCiAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF9tYXJnaW5FbmQ9IjhkcCINCiAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF93ZWlnaHQ9IjEiDQogICAgICAgICAgICAgICAgYW5kcm9pZDp0ZXh0PSLnga/lhajpg6jlvIDlkK8iDQogICAgICAgICAgICAgICAgYW5kcm9pZDp0ZXh0Q29sb3I9IkBhbmRyb2lkOmNvbG9yL3doaXRlIg0KICAgICAgICAgICAgICAgIGFwcDpiYWNrZ3JvdW5kVGludD0iIzRDQUY1MCINCiAgICAgICAgICAgICAgICBhcHA6Y29ybmVyUmFkaXVzPSI4ZHAiIC8+DQoNCiAgICAgICAgICAgIDxjb20uZ29vZ2xlLmFuZHJvaWQubWF0ZXJpYWwuYnV0dG9uLk1hdGVyaWFsQnV0dG9uDQogICAgICAgICAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9idG5fYWxsX29mZiINCiAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF93aWR0aD0iMGRwIg0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0id3JhcF9jb250ZW50Ig0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X21hcmdpblN0YXJ0PSI4ZHAiDQogICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2VpZ2h0PSIxIg0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6dGV4dD0i54Gv5YWo6YOo5YWz6ZetIg0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6dGV4dENvbG9yPSJAYW5kcm9pZDpjb2xvci93aGl0ZSINCiAgICAgICAgICAgICAgICBhcHA6YmFja2dyb3VuZFRpbnQ9IiNGNDQzMzYiDQogICAgICAgICAgICAgICAgYXBwOmNvcm5lclJhZGl1cz0iOGRwIiAvPg0KDQogICAgICAgIDwvTGluZWFyTGF5b3V0Pg0KICAgICAgICA8TGluZWFyTGF5b3V0DQogICAgICAgICAgICBhbmRyb2lkOmxheW91dF93aWR0aD0ibWF0Y2hfcGFyZW50Ig0KICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJ3cmFwX2NvbnRlbnQiDQogICAgICAgICAgICBhbmRyb2lkOm9yaWVudGF0aW9uPSJob3Jpem9udGFsIg0KICAgICAgICAgICAgYW5kcm9pZDp3ZWlnaHRTdW09IjMiDQogICAgICAgICAgICBhbmRyb2lkOmxheW91dF9tYXJnaW5Ub3A9IjIwZHAiPg0KICAgICAgICAgICAgICAgIDxCdXR0b24NCiAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9IjBkcCINCiAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJ3cmFwX2NvbnRlbnQiDQogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6dGV4dD0i5LiA5qGjIg0KICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL3NoYW5fMV9zd2l0Y2hfYnV0dG9uIg0KICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF93ZWlnaHQ9IjEiLz4NCg0KDQogICAgICAgICAgICAgICAgPEJ1dHRvbg0KICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL3NoYW5fMl9zd2l0Y2hfYnV0dG9uIg0KICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF93aWR0aD0iMGRwIg0KICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOnRleHQ9IuS6jOahoyINCiAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJ3cmFwX2NvbnRlbnQiDQogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dlaWdodD0iMSI+DQogICAgICAgICAgICAgICAgPC9CdXR0b24+DQoNCiAgICAgICAgICAgICAgICA8QnV0dG9uDQogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvc2hhbl8zX3N3aXRjaF9idXR0b24iDQogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSIwZHAiDQogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6dGV4dD0i5LiJ5qGjIg0KICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9IndyYXBfY29udGVudCINCiAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2VpZ2h0PSIxIj4NCiAgICAgICAgICAgICAgICA8L0J1dHRvbj4NCg0KICAgICAgICA8L0xpbmVhckxheW91dD4NCiAgICAgICAgPExpbmVhckxheW91dA0KICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9Im1hdGNoX3BhcmVudCINCiAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0id3JhcF9jb250ZW50Ig0KICAgICAgICAgICAgYW5kcm9pZDpvcmllbnRhdGlvbj0iaG9yaXpvbnRhbCINCiAgICAgICAgICAgIGFuZHJvaWQ6d2VpZ2h0U3VtPSIxIg0KICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfbWFyZ2luVG9wPSI4ZHAiPg0KICAgICAgICAgICAgPEJ1dHRvbg0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvc2hhbl80X3N3aXRjaF9idXR0b24iDQogICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9Im1hdGNoX3BhcmVudCINCiAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9Im1hdGNoX3BhcmVudCINCiAgICAgICAgICAgICAgICBhcHA6YmFja2dyb3VuZFRpbnQ9IiMyMzlCRjEiDQoNCiAgICAgICAgICAgICAgICBhbmRyb2lkOnRleHQ9IuWFs+mXremjjuaJhyI+DQoNCiAgICAgICAgICAgIDwvQnV0dG9uPg0KICAgICAgICA8L0xpbmVhckxheW91dD4NCg0KICAgIDwvTGluZWFyTGF5b3V0Pg0KDQo8L1Njcm9sbFZpZXc+
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#E3F2FD">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- 灯光控制区域 -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp"
+            app:cardBackgroundColor="#BBDEFB">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="灯光控制"
+                    android:textSize="20sp"
+                    android:textColor="#1976D2"
+                    android:textStyle="bold"
+                    android:gravity="center" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="16dp"
+                    android:weightSum="3">
+
+                    <!-- 灯1 -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:padding="8dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="灯_1"
+                            android:textSize="30sp"
+                            android:textColor="#424242" />
+
+                        <com.google.android.material.switchmaterial.SwitchMaterial
+                            android:id="@+id/light_1_switch"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:scaleX="1.5"
+                            android:scaleY="1.5"/>
+
+                    </LinearLayout>
+
+                    <!-- 灯2 -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:padding="8dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="灯_2"
+                            android:textSize="30sp"
+                            android:textColor="#424242" />
+
+                        <com.google.android.material.switchmaterial.SwitchMaterial
+                            android:id="@+id/light_2_switch"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:scaleX="1.5"
+                            android:scaleY="1.5"/>
+
+                    </LinearLayout>
+
+                    <!-- 灯3 -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:padding="8dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="灯_3"
+                            android:textSize="30sp"
+                            android:textColor="#424242" />
+
+                        <com.google.android.material.switchmaterial.SwitchMaterial
+                            android:id="@+id/light_3_switch"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:scaleX="1.5"
+                            android:scaleY="1.5"/>
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+
+
+        <!-- 批量控制按钮 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2"
+            android:layout_marginTop="8dp"
+            android:scaleY="1.2"
+            android:scaleX="1">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_all_on"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:text="灯全部开启"
+                android:textColor="@android:color/white"
+                app:backgroundTint="#4CAF50"
+                app:cornerRadius="8dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_all_off"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:text="灯全部关闭"
+                android:textColor="@android:color/white"
+                app:backgroundTint="#F44336"
+                app:cornerRadius="8dp" />
+
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="3"
+            android:layout_marginTop="20dp">
+                <Button
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="一档"
+                    android:id="@+id/shan_1_switch_button"
+                    android:layout_weight="1"/>
+
+
+                <Button
+                    android:id="@+id/shan_2_switch_button"
+                    android:layout_width="0dp"
+                    android:text="二档"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1">
+                </Button>
+
+                <Button
+                    android:id="@+id/shan_3_switch_button"
+                    android:layout_width="0dp"
+                    android:text="三档"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1">
+                </Button>
+
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="1"
+            android:layout_marginTop="8dp">
+            <Button
+                android:id="@+id/shan_4_switch_button"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                app:backgroundTint="#239BF1"
+
+                android:text="关闭风扇">
+
+            </Button>
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

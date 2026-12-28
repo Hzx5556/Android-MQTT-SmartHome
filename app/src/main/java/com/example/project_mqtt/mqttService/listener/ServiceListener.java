@@ -1,1 +1,23 @@
-cGFja2FnZSBjb20uZXhhbXBsZS5wcm9qZWN0X21xdHQubXF0dFNlcnZpY2UubGlzdGVuZXI7DQoNCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29tcG9uZW50TmFtZTsNCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuU2VydmljZUNvbm5lY3Rpb247DQppbXBvcnQgYW5kcm9pZC5vcy5JQmluZGVyOw0KaW1wb3J0IGFuZHJvaWQudXRpbC5Mb2c7DQoNCmltcG9ydCBjb20uZXhhbXBsZS5wcm9qZWN0X21xdHQubXF0dFNlcnZpY2UuTXF0dFNlcnZpY2U7DQppbXBvcnQgY29tLmV4YW1wbGUucHJvamVjdF9tcXR0Lm1xdHRTZXJ2aWNlLmRhdGEuTXNnRGF0YTsNCg0KLyrnm5HlkKzkuovku7YgKi8NCnB1YmxpYyBjbGFzcyBTZXJ2aWNlTGlzdGVuZXIgaW1wbGVtZW50cyBTZXJ2aWNlQ29ubmVjdGlvbiB7DQogICAgQE92ZXJyaWRlDQogICAgcHVibGljIHZvaWQgb25TZXJ2aWNlQ29ubmVjdGVkKENvbXBvbmVudE5hbWUgbmFtZSwgSUJpbmRlciBpQmluZGVyKSB7DQogICAgICAgIE1zZ0RhdGEuc2VydmljZSA9ICgoTXF0dFNlcnZpY2UuQ3VzdG9tQmluZGVyKSBpQmluZGVyKS5nZXRTZXJ2aWNlKCk7DQogICAgICAgIExvZy5kKCJNU0ciLCAiTVFUVC1BbmRyb2lk5pyN5Yqh5bu656uL5a6M5oiQIik7DQogICAgfQ0KDQogICAgQE92ZXJyaWRlDQogICAgcHVibGljIHZvaWQgb25TZXJ2aWNlRGlzY29ubmVjdGVkKENvbXBvbmVudE5hbWUgbmFtZSkgew0KICAgICAgICBNc2dEYXRhLnNlcnZpY2UudW5iaW5kU2VydmljZSh0aGlzKTsNCiAgICB9DQp9DQo=
+package com.example.project_mqtt.mqttService.listener;
+
+import android.content.ComponentName;
+import android.content.ServiceConnection;
+import android.os.IBinder;
+import android.util.Log;
+
+import com.example.project_mqtt.mqttService.MqttService;
+import com.example.project_mqtt.mqttService.data.MsgData;
+
+/*监听事件 */
+public class ServiceListener implements ServiceConnection {
+    @Override
+    public void onServiceConnected(ComponentName name, IBinder iBinder) {
+        MsgData.service = ((MqttService.CustomBinder) iBinder).getService();
+        Log.d("MSG", "MQTT-Android服务建立完成");
+    }
+
+    @Override
+    public void onServiceDisconnected(ComponentName name) {
+        MsgData.service.unbindService(this);
+    }
+}

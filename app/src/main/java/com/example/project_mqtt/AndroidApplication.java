@@ -1,1 +1,89 @@
-cGFja2FnZSBjb20uZXhhbXBsZS5wcm9qZWN0X21xdHQ7DQoNCmltcG9ydCBhbmRyb2lkLmFwcC5BcHBsaWNhdGlvbjsNCmltcG9ydCBhbmRyb2lkLmFwcC5TZXJ2aWNlOw0KaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db21wb25lbnROYW1lOw0KaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0Ow0KaW1wb3J0IGFuZHJvaWQuY29udGVudC5JbnRlbnQ7DQppbXBvcnQgYW5kcm9pZC5jb250ZW50LlNlcnZpY2VDb25uZWN0aW9uOw0KaW1wb3J0IGFuZHJvaWQub3MuSUJpbmRlcjsNCmltcG9ydCBhbmRyb2lkLnV0aWwuTG9nOw0KaW1wb3J0IGphdmEudXRpbC5MaXN0Ow0KaW1wb3J0IGphdmEudXRpbC5BcnJheUxpc3Q7DQppbXBvcnQgY29tLmV4YW1wbGUucHJvamVjdF9tcXR0Lm1xdHRTZXJ2aWNlLk1xdHRTZXJ2aWNlOw0KaW1wb3J0IGNvbS5leGFtcGxlLnByb2plY3RfbXF0dC5tcXR0U2VydmljZS5saXN0ZW5lci5NcXR0TGlzdGVuZXI7DQoNCnB1YmxpYyBjbGFzcyBBbmRyb2lkQXBwbGljYXRpb24gZXh0ZW5kcyBBcHBsaWNhdGlvbiB7DQogICAgcHJpdmF0ZSBzdGF0aWMgQW5kcm9pZEFwcGxpY2F0aW9uIGluc3RhbmNlOw0KICAgIHByaXZhdGUgTXF0dFNlcnZpY2UgbXF0dFNlcnZpY2U7DQogICAgcHJpdmF0ZSBib29sZWFuIGlzU2VydmljZUJvdW5kID0gZmFsc2U7DQogICAgcHJpdmF0ZSBMaXN0PFNlcnZpY2VDb25uZWN0aW9uQ2FsbGJhY2s+IGNvbm5lY3Rpb25DYWxsYmFja3MgPSBuZXcgQXJyYXlMaXN0PD4oKTsNCg0KICAgIHB1YmxpYyBpbnRlcmZhY2UgU2VydmljZUNvbm5lY3Rpb25DYWxsYmFjayB7DQogICAgICAgIHZvaWQgb25TZXJ2aWNlQ29ubmVjdGVkKE1xdHRTZXJ2aWNlIHNlcnZpY2UpOw0KICAgICAgICB2b2lkIG9uU2VydmljZURpc2Nvbm5lY3RlZCgpOw0KICAgIH0NCg0KICAgIEBPdmVycmlkZQ0KICAgIHB1YmxpYyB2b2lkIG9uQ3JlYXRlKCkgew0KICAgICAgICBzdXBlci5vbkNyZWF0ZSgpOw0KICAgICAgICBpbnN0YW5jZSA9IHRoaXM7DQogICAgICAgIHN0YXJ0TXF0dFNlcnZpY2UoKTsNCiAgICB9DQoNCiAgICBwdWJsaWMgc3RhdGljIEFuZHJvaWRBcHBsaWNhdGlvbiBnZXRJbnN0YW5jZSgpIHsNCiAgICAgICAgcmV0dXJuIGluc3RhbmNlOw0KICAgIH0NCg0KICAgIHByaXZhdGUgdm9pZCBzdGFydE1xdHRTZXJ2aWNlKCkgew0KICAgICAgICBJbnRlbnQgc2VydmljZUludGVudCA9IG5ldyBJbnRlbnQodGhpcywgTXF0dFNlcnZpY2UuY2xhc3MpOw0KICAgICAgICBzdGFydFNlcnZpY2Uoc2VydmljZUludGVudCk7DQogICAgICAgIGJpbmRTZXJ2aWNlKHNlcnZpY2VJbnRlbnQsIHNlcnZpY2VDb25uZWN0aW9uLCBDb250ZXh0LkJJTkRfQVVUT19DUkVBVEUpOw0KICAgICAgICBMb2cuZCgiTVNHIiwgIkFwcGxpY2F0aW9uOiDlvIDlp4vnu5HlrppNUVRU5pyN5YqhIik7DQogICAgfQ0KDQogICAgcHJpdmF0ZSBTZXJ2aWNlQ29ubmVjdGlvbiBzZXJ2aWNlQ29ubmVjdGlvbiA9IG5ldyBTZXJ2aWNlQ29ubmVjdGlvbigpIHsNCiAgICAgICAgQE92ZXJyaWRlDQogICAgICAgIHB1YmxpYyB2b2lkIG9uU2VydmljZUNvbm5lY3RlZChDb21wb25lbnROYW1lIG5hbWUsIElCaW5kZXIgc2VydmljZSkgew0KICAgICAgICAgICAgTG9nLmQoIk1TRyIsICJBcHBsaWNhdGlvbjogTVFUVOacjeWKoei/nuaOpeaIkOWKnyIpOw0KICAgICAgICAgICAgTXF0dFNlcnZpY2UuQ3VzdG9tQmluZGVyIGJpbmRlciA9IChNcXR0U2VydmljZS5DdXN0b21CaW5kZXIpIHNlcnZpY2U7DQogICAgICAgICAgICBtcXR0U2VydmljZSA9IGJpbmRlci5nZXRTZXJ2aWNlKCk7DQogICAgICAgICAgICBpc1NlcnZpY2VCb3VuZCA9IHRydWU7DQoNCiAgICAgICAgICAgIC8vIOmAmuefpeaJgOacieetieW+heeahOacjeWKoei/nuaOpeWbnuiwgw0KICAgICAgICAgICAgZm9yIChTZXJ2aWNlQ29ubmVjdGlvbkNhbGxiYWNrIGNhbGxiYWNrIDogY29ubmVjdGlvbkNhbGxiYWNrcykgew0KICAgICAgICAgICAgICAgIGNhbGxiYWNrLm9uU2VydmljZUNvbm5lY3RlZChtcXR0U2VydmljZSk7DQogICAgICAgICAgICB9DQogICAgICAgICAgICBjb25uZWN0aW9uQ2FsbGJhY2tzLmNsZWFyKCk7DQogICAgICAgIH0NCg0KICAgICAgICBAT3ZlcnJpZGUNCiAgICAgICAgcHVibGljIHZvaWQgb25TZXJ2aWNlRGlzY29ubmVjdGVkKENvbXBvbmVudE5hbWUgbmFtZSkgew0KICAgICAgICAgICAgTG9nLmQoIk1TRyIsICJBcHBsaWNhdGlvbjogTVFUVOacjeWKoeaWreW8gCIpOw0KICAgICAgICAgICAgaXNTZXJ2aWNlQm91bmQgPSBmYWxzZTsNCiAgICAgICAgICAgIG1xdHRTZXJ2aWNlID0gbnVsbDsNCg0KICAgICAgICAgICAgLy8g6YCa55+l5omA5pyJ5Zue6LCD5pyN5Yqh5bey5pat5byADQogICAgICAgICAgICBmb3IgKFNlcnZpY2VDb25uZWN0aW9uQ2FsbGJhY2sgY2FsbGJhY2sgOiBjb25uZWN0aW9uQ2FsbGJhY2tzKSB7DQogICAgICAgICAgICAgICAgY2FsbGJhY2sub25TZXJ2aWNlRGlzY29ubmVjdGVkKCk7DQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICB9Ow0KDQogICAgcHVibGljIE1xdHRTZXJ2aWNlIGdldE1xdHRTZXJ2aWNlKCkgew0KICAgICAgICByZXR1cm4gbXF0dFNlcnZpY2U7DQogICAgfQ0KDQogICAgcHVibGljIGJvb2xlYW4gaXNTZXJ2aWNlQm91bmQoKSB7DQogICAgICAgIHJldHVybiBpc1NlcnZpY2VCb3VuZDsNCiAgICB9DQoNCiAgICAvLyDmt7vliqDov57mjqXlm57osIPvvIjnlKjkuo7lpITnkIblvILmraXnu5HlrprvvIkNCiAgICBwdWJsaWMgdm9pZCBhZGRTZXJ2aWNlQ29ubmVjdGlvbkNhbGxiYWNrKFNlcnZpY2VDb25uZWN0aW9uQ2FsbGJhY2sgY2FsbGJhY2spIHsNCiAgICAgICAgaWYgKGlzU2VydmljZUJvdW5kICYmIG1xdHRTZXJ2aWNlICE9IG51bGwpIHsNCiAgICAgICAgICAgIGNhbGxiYWNrLm9uU2VydmljZUNvbm5lY3RlZChtcXR0U2VydmljZSk7DQogICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICBjb25uZWN0aW9uQ2FsbGJhY2tzLmFkZChjYWxsYmFjayk7DQogICAgICAgIH0NCiAgICB9DQp9
+package com.example.project_mqtt;
+
+import android.app.Application;
+import android.app.Service;
+import android.content.ComponentName;
+import android.content.Context;
+import android.content.Intent;
+import android.content.ServiceConnection;
+import android.os.IBinder;
+import android.util.Log;
+import java.util.List;
+import java.util.ArrayList;
+import com.example.project_mqtt.mqttService.MqttService;
+import com.example.project_mqtt.mqttService.listener.MqttListener;
+
+public class AndroidApplication extends Application {
+    private static AndroidApplication instance;
+    private MqttService mqttService;
+    private boolean isServiceBound = false;
+    private List<ServiceConnectionCallback> connectionCallbacks = new ArrayList<>();
+
+    public interface ServiceConnectionCallback {
+        void onServiceConnected(MqttService service);
+        void onServiceDisconnected();
+    }
+
+    @Override
+    public void onCreate() {
+        super.onCreate();
+        instance = this;
+        startMqttService();
+    }
+
+    public static AndroidApplication getInstance() {
+        return instance;
+    }
+
+    private void startMqttService() {
+        Intent serviceIntent = new Intent(this, MqttService.class);
+        startService(serviceIntent);
+        bindService(serviceIntent, serviceConnection, Context.BIND_AUTO_CREATE);
+        Log.d("MSG", "Application: 开始绑定MQTT服务");
+    }
+
+    private ServiceConnection serviceConnection = new ServiceConnection() {
+        @Override
+        public void onServiceConnected(ComponentName name, IBinder service) {
+            Log.d("MSG", "Application: MQTT服务连接成功");
+            MqttService.CustomBinder binder = (MqttService.CustomBinder) service;
+            mqttService = binder.getService();
+            isServiceBound = true;
+
+            // 通知所有等待的服务连接回调
+            for (ServiceConnectionCallback callback : connectionCallbacks) {
+                callback.onServiceConnected(mqttService);
+            }
+            connectionCallbacks.clear();
+        }
+
+        @Override
+        public void onServiceDisconnected(ComponentName name) {
+            Log.d("MSG", "Application: MQTT服务断开");
+            isServiceBound = false;
+            mqttService = null;
+
+            // 通知所有回调服务已断开
+            for (ServiceConnectionCallback callback : connectionCallbacks) {
+                callback.onServiceDisconnected();
+            }
+        }
+    };
+
+    public MqttService getMqttService() {
+        return mqttService;
+    }
+
+    public boolean isServiceBound() {
+        return isServiceBound;
+    }
+
+    // 添加连接回调（用于处理异步绑定）
+    public void addServiceConnectionCallback(ServiceConnectionCallback callback) {
+        if (isServiceBound && mqttService != null) {
+            callback.onServiceConnected(mqttService);
+        } else {
+            connectionCallbacks.add(callback);
+        }
+    }
+}

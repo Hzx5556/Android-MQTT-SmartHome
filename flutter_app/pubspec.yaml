@@ -1,1 +1,21 @@
-bmFtZTogcHJvamVjdF9tcXR0X2ZsdXR0ZXINCmRlc2NyaXB0aW9uOiBBIEZsdXR0ZXIgcmVwbGljYSBvZiB0aGUgQW5kcm9pZCBNUVRUIGFwcA0KcHVibGlzaF90bzogJ25vbmUnDQp2ZXJzaW9uOiAwLjEuMA0KZW52aXJvbm1lbnQ6DQogIHNkazogIj49Mi4xOC4wIDw0LjAuMCINCg0KZGVwZW5kZW5jaWVzOg0KICBmbHV0dGVyOg0KICAgIHNkazogZmx1dHRlcg0KICBtcXR0X2NsaWVudDogXjkuNi4wDQogIHByb3ZpZGVyOiBeNi4wLjANCg0KZGV2X2RlcGVuZGVuY2llczoNCiAgZmx1dHRlcl90ZXN0Og0KICAgIHNkazogZmx1dHRlcg0KDQpmbHV0dGVyOg0KICB1c2VzLW1hdGVyaWFsLWRlc2lnbjogdHJ1ZQ0KICBhc3NldHM6DQogICAgLSBhc3NldHMvDQo=
+name: project_mqtt_flutter
+description: A Flutter replica of the Android MQTT app
+publish_to: 'none'
+version: 0.1.0
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  mqtt_client: ^9.6.0
+  provider: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/

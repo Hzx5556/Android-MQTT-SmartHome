@@ -1,1 +1,7 @@
-PHJlc291cmNlcyB4bWxuczp0b29scz0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vdG9vbHMiPgogICAgPCEtLSBCYXNlIGFwcGxpY2F0aW9uIHRoZW1lLiAtLT4KICAgIDxzdHlsZSBuYW1lPSJCYXNlLlRoZW1lLlByb2plY3RfbXF0dCIgcGFyZW50PSJUaGVtZS5NYXRlcmlhbDMuRGF5TmlnaHQuTm9BY3Rpb25CYXIiPgogICAgICAgIDwhLS0gQ3VzdG9taXplIHlvdXIgZGFyayB0aGVtZSBoZXJlLiAtLT4KICAgICAgICA8IS0tIDxpdGVtIG5hbWU9ImNvbG9yUHJpbWFyeSI+QGNvbG9yL215X2RhcmtfcHJpbWFyeTwvaXRlbT4gLS0+CiAgICA8L3N0eWxlPgo8L3Jlc291cmNlcz4=
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Project_mqtt" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your dark theme here. -->
+        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+    </style>
+</resources>

@@ -1,1 +1,126 @@
-cGFja2FnZSBjb20uZXhhbXBsZS5wcm9qZWN0X21xdHQ7CgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudDsKaW1wb3J0IGFuZHJvaWQub3MuQnVuZGxlOwppbXBvcnQgYW5kcm9pZC51dGlsLkxvZzsKaW1wb3J0IGFuZHJvaWQudmlldy5MYXlvdXRJbmZsYXRlcjsKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3OwppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdHcm91cDsKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LlRleHRWaWV3OwoKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uTm9uTnVsbDsKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uTnVsbGFibGU7CmltcG9ydCBhbmRyb2lkeC5mcmFnbWVudC5hcHAuRnJhZ21lbnQ7CgpwdWJsaWMgY2xhc3MgUHJvZmlsZUZyYWdtZW50IGV4dGVuZHMgRnJhZ21lbnQgewoKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIFN0cmluZyBUQUcgPSAiUHJvZmlsZUZyYWdtZW50IjsKCiAgICBwcml2YXRlIFRleHRWaWV3IHRvdGFsRGV2aWNlcywgb25saW5lRGV2aWNlcywgb2ZmbGluZURldmljZXM7CgogICAgcHJpdmF0ZSBNYWluQWN0aXZpdHkgbWFpbkFjdGl2aXR5OwoKICAgIEBOdWxsYWJsZQogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgVmlldyBvbkNyZWF0ZVZpZXcoQE5vbk51bGwgTGF5b3V0SW5mbGF0ZXIgaW5mbGF0ZXIsIEBOdWxsYWJsZSBWaWV3R3JvdXAgY29udGFpbmVyLCBATnVsbGFibGUgQnVuZGxlIHNhdmVkSW5zdGFuY2VTdGF0ZSkgewogICAgICAgIC8vIDEuIOWKoOi9veW4g+WxgO+8jOi/lOWbnuaguSBWaWV377yI5LuF5YGa5Yqg6L2977yM5LiN5aSE55CG5o6n5Lu277yJCiAgICAgICAgVmlldyByb290VmlldyA9IGluZmxhdGVyLmluZmxhdGUoUi5sYXlvdXQuZnJhZ21lbnRfcHJvZmlsZSwgY29udGFpbmVyLCBmYWxzZSk7CiAgICAgICAgTG9nLmQoVEFHLCAi5Liq5Lq65Lit5b+D55WM6Z2i6KeG5Zu+5Yid5aeL5YyW5a6M5oiQIik7CiAgICAgICAgcmV0dXJuIHJvb3RWaWV3OyAvLyDlv4Xpobvov5Tlm57liqDovb3lpb3nmoTmoLkgVmlldwogICAgfQoKICAgIEBPdmVycmlkZQogICAgcHVibGljIHZvaWQgb25WaWV3Q3JlYXRlZChATm9uTnVsbCBWaWV3IHZpZXcsIEBOdWxsYWJsZSBCdW5kbGUgc2F2ZWRJbnN0YW5jZVN0YXRlKSB7CiAgICAgICAgc3VwZXIub25WaWV3Q3JlYXRlZCh2aWV3LCBzYXZlZEluc3RhbmNlU3RhdGUpOwogICAgICAgIG1haW5BY3Rpdml0eSA9IChNYWluQWN0aXZpdHkpIGdldEFjdGl2aXR5KCk7CiAgICAgICAgLy8g5p+l5om+5o6n5Lu277yI55SoIG9uVmlld0NyZWF0ZWQg55qE5Y+C5pWwIHZpZXfvvIzogIzpnZ4gZ2V0Vmlldygp77yJCiAgICAgICAgaW5pdFZpZXdzKHZpZXcpOwogICAgICAgIC8vIOe7keWumuS6i+S7tgogICAgICAgIHNldHVwTGlzdGVuZXJzKCk7CiAgICB9CgogICAgcHJpdmF0ZSB2b2lkIGluaXRWaWV3cyhWaWV3IHZpZXcpIHsKICAgICAgICAvLyDorr7lpIfnu5/orqEKICAgICAgICB0b3RhbERldmljZXMgPSB2aWV3LmZpbmRWaWV3QnlJZChSLmlkLnRvdGFsX2RldmljZXMpOwogICAgICAgIG9ubGluZURldmljZXMgPSB2aWV3LmZpbmRWaWV3QnlJZChSLmlkLm9ubGluZV9kZXZpY2VzKTsKICAgICAgICBvZmZsaW5lRGV2aWNlcyA9IHZpZXcuZmluZFZpZXdCeUlkKFIuaWQub2ZmbGluZV9kZXZpY2VzKTsKCiAgICAgICAgLy8g5Yid5aeL5YyW6K6+5aSH57uf6K6hCiAgICAgICAgdXBkYXRlRGV2aWNlU3RhdHMoMTUsIDE1LCAwKTsKCiAgICAgICAgTG9nLmQoVEFHLCAi5Liq5Lq65Lit5b+D55WM6Z2i6KeG5Zu+5Yid5aeL5YyW5a6M5oiQIik7CiAgICB9CgogICAgcHJpdmF0ZSB2b2lkIHNldHVwTGlzdGVuZXJzKCkgewogICAgICAgIC8vIOezu+e7n+iuvue9rgogICAgICAgIFZpZXcgbWVudVNldHRpbmdzID0gZ2V0VmlldygpLmZpbmRWaWV3QnlJZChSLmlkLm1lbnVfc2V0dGluZ3MpOwogICAgICAgIGlmIChtZW51U2V0dGluZ3MgIT0gbnVsbCkgewogICAgICAgICAgICBtZW51U2V0dGluZ3Muc2V0T25DbGlja0xpc3RlbmVyKHYgLT4gewogICAgICAgICAgICAgICAgTG9nLmQoVEFHLCAi54K55Ye757O757uf6K6+572uIik7CiAgICAgICAgICAgICAgICAvLyBUT0RPOiDot7PovazliLDns7vnu5/orr7nva7pobXpnaIKICAgICAgICAgICAgfSk7CiAgICAgICAgfQoKICAgICAgICAvLyDlhbPkuo7miJHku6wKICAgICAgICBWaWV3IG1lbnVBYm91dCA9IGdldFZpZXcoKS5maW5kVmlld0J5SWQoUi5pZC5tZW51X2Fib3V0KTsKICAgICAgICBpZiAobWVudUFib3V0ICE9IG51bGwpIHsKICAgICAgICAgICAgbWVudUFib3V0LnNldE9uQ2xpY2tMaXN0ZW5lcih2IC0+IHsKICAgICAgICAgICAgICAgIExvZy5kKFRBRywgIueCueWHu+WFs+S6juaIkeS7rCIpOwogICAgICAgICAgICAgICAgLy8gVE9ETzog5pi+56S65YWz5LqO5oiR5Lus5a+56K+d5qGGCiAgICAgICAgICAgIH0pOwogICAgICAgIH0KCiAgICAgICAgLy8g6YCA5Ye655m75b2VCiAgICAgICAgVmlldyBtZW51TG9nb3V0ID0gZ2V0VmlldygpLmZpbmRWaWV3QnlJZChSLmlkLm1lbnVfbG9nb3V0KTsKICAgICAgICBpZiAobWVudUxvZ291dCAhPSBudWxsKSB7CiAgICAgICAgICAgIG1lbnVMb2dvdXQuc2V0T25DbGlja0xpc3RlbmVyKHYgLT4gewogICAgICAgICAgICAgICAgTG9nLmQoVEFHLCAi54K55Ye76YCA5Ye655m75b2VIik7CiAgICAgICAgICAgICAgICBsb2dvdXQoKTsKICAgICAgICAgICAgfSk7CiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICog5pu05paw6K6+5aSH57uf6K6h5L+h5oGvCiAgICAgKi8KICAgIHByaXZhdGUgdm9pZCB1cGRhdGVEZXZpY2VTdGF0cyhpbnQgdG90YWwsIGludCBvbmxpbmUsIGludCBvZmZsaW5lKSB7CiAgICAgICAgaWYgKGdldEFjdGl2aXR5KCkgIT0gbnVsbCkgewogICAgICAgICAgICBnZXRBY3Rpdml0eSgpLnJ1bk9uVWlUaHJlYWQoKCkgLT4gewogICAgICAgICAgICAgICAgdG90YWxEZXZpY2VzLnNldFRleHQoU3RyaW5nLnZhbHVlT2YodG90YWwpKTsKICAgICAgICAgICAgICAgIG9ubGluZURldmljZXMuc2V0VGV4dChTdHJpbmcudmFsdWVPZihvbmxpbmUpKTsKICAgICAgICAgICAgICAgIG9mZmxpbmVEZXZpY2VzLnNldFRleHQoU3RyaW5nLnZhbHVlT2Yob2ZmbGluZSkpOwogICAgICAgICAgICB9KTsKICAgICAgICB9CiAgICB9CgogICAgLyoqCiAgICAgKiDpgIDlh7rnmbvlvZUKICAgICAqLwogICAgcHJpdmF0ZSB2b2lkIGxvZ291dCgpIHsKICAgICAgICAvLyDlgZzmraJNUVRU5pyN5YqhCiAgICAgICAgaWYgKG1haW5BY3Rpdml0eSAhPSBudWxsICYmIG1haW5BY3Rpdml0eS5nZXRNcXR0U2VydmljZSgpICE9IG51bGwpIHsKICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIG1haW5BY3Rpdml0eS5nZXRNcXR0U2VydmljZSgpLnN0b3BTZXJ2ZXIoKTsKICAgICAgICAgICAgfSBjYXRjaCAoRXhjZXB0aW9uIGUpIHsKICAgICAgICAgICAgICAgIExvZy5lKFRBRywgIuWBnOatouacjeWKoemUmeivrzogIiArIGUuZ2V0TWVzc2FnZSgpKTsKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgLy8g6Lez6L2s5Yiw55m75b2V6aG16Z2iCiAgICAgICAgSW50ZW50IGludGVudCA9IG5ldyBJbnRlbnQoZ2V0QWN0aXZpdHkoKSwgTG9naW5BY3Rpdml0eS5jbGFzcyk7CiAgICAgICAgaW50ZW50LnNldEZsYWdzKEludGVudC5GTEFHX0FDVElWSVRZX0NMRUFSX1RBU0sgfCBJbnRlbnQuRkxBR19BQ1RJVklUWV9ORVdfVEFTSyk7CiAgICAgICAgc3RhcnRBY3Rpdml0eShpbnRlbnQpOwoKICAgICAgICBMb2cuZChUQUcsICLnlKjmiLfpgIDlh7rnmbvlvZUiKTsKICAgIH0KCiAgICAvKioKICAgICAqIOWkhOeQhk1RVFTmtojmga8KICAgICAqLwogICAgcHVibGljIHZvaWQgaGFuZGxlTXF0dE1lc3NhZ2UoU3RyaW5nIHRvcGljLCBTdHJpbmcgbWVzc2FnZSkgewogICAgICAgIExvZy5kKFRBRywgIuWkhOeQhuS4quS6uuS4reW/g+a2iOaBrzogIiArIHRvcGljKTsKCiAgICAgICAgLy8g6L+Z6YeM5Y+v5Lul5aSE55CG6K6+5aSH6L+e5o6l54q25oCB55qE5Y+Y5YyWCiAgICAgICAgLy8g5L6L5aaC77ya5b2T6K6+5aSH6L+e5o6l54q25oCB5pS55Y+Y5pe277yM5pu05paw6K6+5aSH57uf6K6hCiAgICB9Cn0=
+package com.example.project_mqtt;
+
+import android.content.Intent;
+import android.os.Bundle;
+import android.util.Log;
+import android.view.LayoutInflater;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.TextView;
+
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+import androidx.fragment.app.Fragment;
+
+public class ProfileFragment extends Fragment {
+
+    private static final String TAG = "ProfileFragment";
+
+    private TextView totalDevices, onlineDevices, offlineDevices;
+
+    private MainActivity mainActivity;
+
+    @Nullable
+    @Override
+    public View onCreateView(@NonNull LayoutInflater inflater, @Nullable ViewGroup container, @Nullable Bundle savedInstanceState) {
+        // 1. 加载布局，返回根 View（仅做加载，不处理控件）
+        View rootView = inflater.inflate(R.layout.fragment_profile, container, false);
+        Log.d(TAG, "个人中心界面视图初始化完成");
+        return rootView; // 必须返回加载好的根 View
+    }
+
+    @Override
+    public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
+        super.onViewCreated(view, savedInstanceState);
+        mainActivity = (MainActivity) getActivity();
+        // 查找控件（用 onViewCreated 的参数 view，而非 getView()）
+        initViews(view);
+        // 绑定事件
+        setupListeners();
+    }
+
+    private void initViews(View view) {
+        // 设备统计
+        totalDevices = view.findViewById(R.id.total_devices);
+        onlineDevices = view.findViewById(R.id.online_devices);
+        offlineDevices = view.findViewById(R.id.offline_devices);
+
+        // 初始化设备统计
+        updateDeviceStats(15, 15, 0);
+
+        Log.d(TAG, "个人中心界面视图初始化完成");
+    }
+
+    private void setupListeners() {
+        // 系统设置
+        View menuSettings = getView().findViewById(R.id.menu_settings);
+        if (menuSettings != null) {
+            menuSettings.setOnClickListener(v -> {
+                Log.d(TAG, "点击系统设置");
+                // TODO: 跳转到系统设置页面
+            });
+        }
+
+        // 关于我们
+        View menuAbout = getView().findViewById(R.id.menu_about);
+        if (menuAbout != null) {
+            menuAbout.setOnClickListener(v -> {
+                Log.d(TAG, "点击关于我们");
+                // TODO: 显示关于我们对话框
+            });
+        }
+
+        // 退出登录
+        View menuLogout = getView().findViewById(R.id.menu_logout);
+        if (menuLogout != null) {
+            menuLogout.setOnClickListener(v -> {
+                Log.d(TAG, "点击退出登录");
+                logout();
+            });
+        }
+    }
+
+    /**
+     * 更新设备统计信息
+     */
+    private void updateDeviceStats(int total, int online, int offline) {
+        if (getActivity() != null) {
+            getActivity().runOnUiThread(() -> {
+                totalDevices.setText(String.valueOf(total));
+                onlineDevices.setText(String.valueOf(online));
+                offlineDevices.setText(String.valueOf(offline));
+            });
+        }
+    }
+
+    /**
+     * 退出登录
+     */
+    private void logout() {
+        // 停止MQTT服务
+        if (mainActivity != null && mainActivity.getMqttService() != null) {
+            try {
+                mainActivity.getMqttService().stopServer();
+            } catch (Exception e) {
+                Log.e(TAG, "停止服务错误: " + e.getMessage());
+            }
+        }
+
+        // 跳转到登录页面
+        Intent intent = new Intent(getActivity(), LoginActivity.class);
+        intent.setFlags(Intent.FLAG_ACTIVITY_CLEAR_TASK | Intent.FLAG_ACTIVITY_NEW_TASK);
+        startActivity(intent);
+
+        Log.d(TAG, "用户退出登录");
+    }
+
+    /**
+     * 处理MQTT消息
+     */
+    public void handleMqttMessage(String topic, String message) {
+        Log.d(TAG, "处理个人中心消息: " + topic);
+
+        // 这里可以处理设备连接状态的变化
+        // 例如：当设备连接状态改变时，更新设备统计
+    }
+}

@@ -1,1 +1,68 @@
-cGFja2FnZSBjb20uZXhhbXBsZS5wcm9qZWN0X21xdHQubXF0dFNlcnZpY2UubGlzdGVuZXI7DQoNCmltcG9ydCBhbmRyb2lkLmFwcC5BY3Rpdml0eTsNCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50Ow0KaW1wb3J0IGFuZHJvaWQudXRpbC5Mb2c7DQppbXBvcnQgYW5kcm9pZC53aWRnZXQuVG9hc3Q7DQoNCmltcG9ydCBqYXZhLnV0aWwuQXJyYXlzOw0KDQppbXBvcnQgY29tLmV4YW1wbGUucHJvamVjdF9tcXR0Lm1xdHRTZXJ2aWNlLmRhdGEuTXNnRGF0YTsNCmltcG9ydCBjb20uZXhhbXBsZS5wcm9qZWN0X21xdHQubXF0dFNlcnZpY2UuTXF0dFNlcnZpY2U7DQppbXBvcnQgY29tLmV4YW1wbGUucHJvamVjdF9tcXR0LkFuZHJvaWRBcHBsaWNhdGlvbjsNCmltcG9ydCBjb20uZXhhbXBsZS5wcm9qZWN0X21xdHQuTWFpbkFjdGl2aXR5Ow0KcHVibGljIGNsYXNzIE1xdHRMaXN0ZW5lciBpbXBsZW1lbnRzIE1xdHRTZXJ2aWNlLm9uTXF0dFN0YXRlTGlzcmVuZXIgew0KICAgIHByaXZhdGUgQWN0aXZpdHkgYWM7DQoNCiAgICBwdWJsaWMgTXF0dExpc3RlbmVyKEFjdGl2aXR5IGFjKSB7DQogICAgICAgIHRoaXMuYWMgPSBhYzsNCiAgICB9DQoNCiAgICBAT3ZlcnJpZGUNCiAgICBwdWJsaWMgdm9pZCBvblN1Y2Nlc3MoKSB7DQogICAgICAgIExvZy5lKCJNU0ciLCAiTVFUVOeZu+W9leaIkOWKnyIpOw0KICAgICAgICBhYy5ydW5PblVpVGhyZWFkKCgpIC0+IHsNCiAgICAgICAgICAgIFRvYXN0Lm1ha2VUZXh0KGFjLCAiTVFUVOeZu+W9leaIkOWKn++8gSIsIFRvYXN0LkxFTkdUSF9TSE9SVCkuc2hvdygpOw0KDQogICAgICAgICAgICAvLyDorqLpmIXkuLvpopgNCiAgICAgICAgICAgIEFuZHJvaWRBcHBsaWNhdGlvbiBhcHAgPSAoQW5kcm9pZEFwcGxpY2F0aW9uKSBhYy5nZXRBcHBsaWNhdGlvbigpOw0KICAgICAgICAgICAgaWYgKGFwcC5pc1NlcnZpY2VCb3VuZCgpKSB7DQogICAgICAgICAgICAgICAgTXF0dFNlcnZpY2Ugc2VydmljZSA9IGFwcC5nZXRNcXR0U2VydmljZSgpOw0KICAgICAgICAgICAgICAgIHNlcnZpY2Uuc3Vic2NyaWJlTXVsdGlwbGVUb3BpY3MoQXJyYXlzLmFzTGlzdChNc2dEYXRhLnQxLCBNc2dEYXRhLnQyKSwgMSk7DQogICAgICAgICAgICB9DQoNCiAgICAgICAgICAgIC8vIOi3s+i9rOWIsOS4u+eVjOmdog0KICAgICAgICAgICAgSW50ZW50IGludGVudCA9IG5ldyBJbnRlbnQoYWMsIE1haW5BY3Rpdml0eS5jbGFzcyk7DQogICAgICAgICAgICBhYy5zdGFydEFjdGl2aXR5KGludGVudCk7DQogICAgICAgICAgICBhYy5maW5pc2goKTsNCiAgICAgICAgfSk7DQogICAgfQ0KDQogICAgQE92ZXJyaWRlDQogICAgcHVibGljIHZvaWQgb25GYWlsKCkgew0KICAgICAgICBMb2cuZSgiTVNHIiwgIk1RVFTpk77mjqXlpLHotKUiKTsNCiAgICAgICAgYWMucnVuT25VaVRocmVhZCgoKSAtPiB7DQogICAgICAgICAgICBUb2FzdC5tYWtlVGV4dChhYywgIk1RVFTpk77mjqXlpLHotKXvvIEiLCBUb2FzdC5MRU5HVEhfU0hPUlQpLnNob3coKTsNCiAgICAgICAgfSk7DQogICAgfQ0KDQogICAgQE92ZXJyaWRlDQogICAgcHVibGljIHZvaWQgb25EYXRhKFN0cmluZyB0b3BpYywgU3RyaW5nIG1zZykgew0KICAgICAgICBMb2cuZSgiTVNHIiwgIk1RVFQt6K6i6ZiF5L+h5oGvOiIgKyB0b3BpYyk7DQogICAgICAgIExvZy5lKCJNU0ciLCAiTVFUVC3mlLbliLDmlbDmja46IiArIG1zZyk7DQoNCiAgICAgICAgLy8g5aSE55CG5o6l5pS25Yiw55qE5pWw5o2uDQovLyAgICAgICAgaGFuZGxlSW5jb21pbmdNZXNzYWdlKHRvcGljLCBtc2cpOw0KICAgIH0NCg0KLy8gICAgcHJpdmF0ZSB2b2lkIGhhbmRsZUluY29taW5nTWVzc2FnZShTdHJpbmcgdG9waWMsIFN0cmluZyBtc2cpIHsNCi8vICAgICAgICAvLyDmoLnmja7kuI3lkIznmoTkuLvpopjlpITnkIbmtojmga8NCi8vICAgICAgICB0cnkgew0KLy8gICAgICAgICAgICBKU09OT2JqZWN0IGpzb24gPSBuZXcgSlNPTk9iamVjdChtc2cpOw0KLy8gICAgICAgICAgICAvLyDop6PmnpDlkozlpITnkIbmtojmga/pgLvovpENCi8vICAgICAgICB9IGNhdGNoIChKU09ORXhjZXB0aW9uIGUpIHsNCi8vICAgICAgICAgICAgTG9nLmUoIk1TRyIsICJKU09O6Kej5p6Q6ZSZ6K+vOiAiICsgZS5nZXRNZXNzYWdlKCkpOw0KLy8gICAgICAgIH0NCi8vICAgIH0NCn0NCg0K
+package com.example.project_mqtt.mqttService.listener;
+
+import android.app.Activity;
+import android.content.Intent;
+import android.util.Log;
+import android.widget.Toast;
+
+import java.util.Arrays;
+
+import com.example.project_mqtt.mqttService.data.MsgData;
+import com.example.project_mqtt.mqttService.MqttService;
+import com.example.project_mqtt.AndroidApplication;
+import com.example.project_mqtt.MainActivity;
+public class MqttListener implements MqttService.onMqttStateLisrener {
+    private Activity ac;
+
+    public MqttListener(Activity ac) {
+        this.ac = ac;
+    }
+
+    @Override
+    public void onSuccess() {
+        Log.e("MSG", "MQTT登录成功");
+        ac.runOnUiThread(() -> {
+            Toast.makeText(ac, "MQTT登录成功！", Toast.LENGTH_SHORT).show();
+
+            // 订阅主题
+            AndroidApplication app = (AndroidApplication) ac.getApplication();
+            if (app.isServiceBound()) {
+                MqttService service = app.getMqttService();
+                service.subscribeMultipleTopics(Arrays.asList(MsgData.t1, MsgData.t2), 1);
+            }
+
+            // 跳转到主界面
+            Intent intent = new Intent(ac, MainActivity.class);
+            ac.startActivity(intent);
+            ac.finish();
+        });
+    }
+
+    @Override
+    public void onFail() {
+        Log.e("MSG", "MQTT链接失败");
+        ac.runOnUiThread(() -> {
+            Toast.makeText(ac, "MQTT链接失败！", Toast.LENGTH_SHORT).show();
+        });
+    }
+
+    @Override
+    public void onData(String topic, String msg) {
+        Log.e("MSG", "MQTT-订阅信息:" + topic);
+        Log.e("MSG", "MQTT-收到数据:" + msg);
+
+        // 处理接收到的数据
+//        handleIncomingMessage(topic, msg);
+    }
+
+//    private void handleIncomingMessage(String topic, String msg) {
+//        // 根据不同的主题处理消息
+//        try {
+//            JSONObject json = new JSONObject(msg);
+//            // 解析和处理消息逻辑
+//        } catch (JSONException e) {
+//            Log.e("MSG", "JSON解析错误: " + e.getMessage());
+//        }
+//    }
+}
+

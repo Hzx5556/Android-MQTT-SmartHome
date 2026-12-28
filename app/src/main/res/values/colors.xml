@@ -1,1 +1,31 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlcz4KICAgIDxjb2xvciBuYW1lPSJjb2xvclByaW1hcnkiPiMxNjVERkY8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9ImNvbG9yUHJpbWFyeURhcmsiPiMwRTQyRDI8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9ImNvbG9yQWNjZW50Ij4jMzZDRkM5PC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJiZ19saWdodCI+I0Y1RjdGQTwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0idGV4dF9wcmltYXJ5Ij4jMUQyMTI5PC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJ0ZXh0X3NlY29uZGFyeSI+Izg2OTA5QzwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0iaW5wdXRfYmciPiNGRkZGRkY8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9ImVycm9yX3JlZCI+I0Y1M0YzRjwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0iZGl2aWRlciI+I0U1RTZFQjwvY29sb3I+CiAgICA8IS0tIOS4u+imgeminOiJsiAtLT4KICAgIDxjb2xvciBuYW1lPSJwcmltYXJ5X2NvbG9yIj4jMjE5NkYzPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJwcmltYXJ5X2RhcmsiPiMxOTc2RDI8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9InByaW1hcnlfbGlnaHQiPiNCQkRFRkI8L2NvbG9yPgoKICAgIDwhLS0g54q25oCB6aKc6ImyIC0tPgogICAgPGNvbG9yIG5hbWU9ImdyZWVuIj4jNENBRjUwPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJyZWQiPiNGNDQzMzY8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im9yYW5nZSI+I0ZGOTgwMDwvY29sb3I+CgogICAgPCEtLSDmlofmnKzpopzoibIgLS0+CgogICAgPGNvbG9yIG5hbWU9InRleHRfd2hpdGUiPiNGRkZGRkY8L2NvbG9yPgoKICAgIDwhLS0g6IOM5pmv6aKc6ImyIC0tPgogICAgPGNvbG9yIG5hbWU9ImJhY2tncm91bmRfbGlnaHQiPiNFM0YyRkQ8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9ImNhcmRfYmFja2dyb3VuZCI+I0JCREVGQjwvY29sb3I+CgogICAgPGNvbG9yIG5hbWU9ImRlc2lnbl9kZWZhdWx0X2NvbG9yX3ByaW1hcnkiPiNGRjYyMDBFRTwvY29sb3I+CjwvcmVzb3VyY2VzPgo=
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#165DFF</color>
+    <color name="colorPrimaryDark">#0E42D2</color>
+    <color name="colorAccent">#36CFC9</color>
+    <color name="bg_light">#F5F7FA</color>
+    <color name="text_primary">#1D2129</color>
+    <color name="text_secondary">#86909C</color>
+    <color name="input_bg">#FFFFFF</color>
+    <color name="error_red">#F53F3F</color>
+    <color name="divider">#E5E6EB</color>
+    <!-- 主要颜色 -->
+    <color name="primary_color">#2196F3</color>
+    <color name="primary_dark">#1976D2</color>
+    <color name="primary_light">#BBDEFB</color>
+
+    <!-- 状态颜色 -->
+    <color name="green">#4CAF50</color>
+    <color name="red">#F44336</color>
+    <color name="orange">#FF9800</color>
+
+    <!-- 文本颜色 -->
+
+    <color name="text_white">#FFFFFF</color>
+
+    <!-- 背景颜色 -->
+    <color name="background_light">#E3F2FD</color>
+    <color name="card_background">#BBDEFB</color>
+
+    <color name="design_default_color_primary">#FF6200EE</color>
+</resources>

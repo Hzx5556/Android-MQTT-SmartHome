@@ -1,1 +1,15 @@
-IyBwcm9qZWN0X21xdHRfZmx1dHRlcg0KDQpBIG1pbmltYWwgRmx1dHRlciB0ZW1wbGF0ZSByZXBsaWNhdGluZyB0aGUgQW5kcm9pZCBNUVRUIGFwcCBjb3JlIGZlYXR1cmVzLg0KDQpRdWljayBzdGFydDoNCg0KYGBgYmFzaA0KY2QgZmx1dHRlcl9hcHANCmZsdXR0ZXIgcHViIGdldA0KZmx1dHRlciBydW4NCmBgYA0KDQpOb3RlczoNCi0gRXhhbXBsZSB1c2VzIGBtcXR0X2NsaWVudGAgaW4gRGFydCBmb3IgY29ubmVjdC9zdWJzY3JpYmUvcHVibGlzaC4NCi0gRm9yIHBlcnNpc3RlbnQgYmFja2dyb3VuZCBzZXJ2aWNlcyBvciBvcmlnaW5hbCBBbmRyb2lkIFNlcnZpY2UgcmV1c2UsIGludGVncmF0ZSB2aWEgUGxhdGZvcm0gQ2hhbm5lbHMgb3Iga2VlcCBuYXRpdmUgU2VydmljZSBpbiBgYW5kcm9pZC9gIGFuZCBjb21tdW5pY2F0ZSB3aXRoIEZsdXR0ZXIuDQo=
+# project_mqtt_flutter
+
+A minimal Flutter template replicating the Android MQTT app core features.
+
+Quick start:
+
+```bash
+cd flutter_app
+flutter pub get
+flutter run
+```
+
+Notes:
+- Example uses `mqtt_client` in Dart for connect/subscribe/publish.
+- For persistent background services or original Android Service reuse, integrate via Platform Channels or keep native Service in `android/` and communicate with Flutter.

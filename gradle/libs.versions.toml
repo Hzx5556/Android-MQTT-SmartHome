@@ -1,1 +1,22 @@
-W3ZlcnNpb25zXQphZ3AgPSAiOC4xMy4wIgpqdW5pdCA9ICI0LjEzLjIiCmp1bml0VmVyc2lvbiA9ICIxLjEuNSIKZXNwcmVzc29Db3JlID0gIjMuNS4xIgphcHBjb21wYXQgPSAiMS42LjEiCm1hdGVyaWFsID0gIjEuMTAuMCIKYWN0aXZpdHkgPSAiMS44LjAiCmNvbnN0cmFpbnRsYXlvdXQgPSAiMi4xLjQiCgpbbGlicmFyaWVzXQpqdW5pdCA9IHsgZ3JvdXAgPSAianVuaXQiLCBuYW1lID0gImp1bml0IiwgdmVyc2lvbi5yZWYgPSAianVuaXQiIH0KZXh0LWp1bml0ID0geyBncm91cCA9ICJhbmRyb2lkeC50ZXN0LmV4dCIsIG5hbWUgPSAianVuaXQiLCB2ZXJzaW9uLnJlZiA9ICJqdW5pdFZlcnNpb24iIH0KZXNwcmVzc28tY29yZSA9IHsgZ3JvdXAgPSAiYW5kcm9pZHgudGVzdC5lc3ByZXNzbyIsIG5hbWUgPSAiZXNwcmVzc28tY29yZSIsIHZlcnNpb24ucmVmID0gImVzcHJlc3NvQ29yZSIgfQphcHBjb21wYXQgPSB7IGdyb3VwID0gImFuZHJvaWR4LmFwcGNvbXBhdCIsIG5hbWUgPSAiYXBwY29tcGF0IiwgdmVyc2lvbi5yZWYgPSAiYXBwY29tcGF0IiB9Cm1hdGVyaWFsID0geyBncm91cCA9ICJjb20uZ29vZ2xlLmFuZHJvaWQubWF0ZXJpYWwiLCBuYW1lID0gIm1hdGVyaWFsIiwgdmVyc2lvbi5yZWYgPSAibWF0ZXJpYWwiIH0KYWN0aXZpdHkgPSB7IGdyb3VwID0gImFuZHJvaWR4LmFjdGl2aXR5IiwgbmFtZSA9ICJhY3Rpdml0eSIsIHZlcnNpb24ucmVmID0gImFjdGl2aXR5IiB9CmNvbnN0cmFpbnRsYXlvdXQgPSB7IGdyb3VwID0gImFuZHJvaWR4LmNvbnN0cmFpbnRsYXlvdXQiLCBuYW1lID0gImNvbnN0cmFpbnRsYXlvdXQiLCB2ZXJzaW9uLnJlZiA9ICJjb25zdHJhaW50bGF5b3V0IiB9CgpbcGx1Z2luc10KYW5kcm9pZC1hcHBsaWNhdGlvbiA9IHsgaWQgPSAiY29tLmFuZHJvaWQuYXBwbGljYXRpb24iLCB2ZXJzaW9uLnJlZiA9ICJhZ3AiIH0KCg==
+[versions]
+agp = "8.13.0"
+junit = "4.13.2"
+junitVersion = "1.1.5"
+espressoCore = "3.5.1"
+appcompat = "1.6.1"
+material = "1.10.0"
+activity = "1.8.0"
+constraintlayout = "2.1.4"
+
+[libraries]
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+ext-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
+espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+activity = { group = "androidx.activity", name = "activity", version.ref = "activity" }
+constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+
